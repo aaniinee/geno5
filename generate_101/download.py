@@ -1,18 +1,7 @@
-#!/usr/bin/env python3
-"""Download vertebrate alpha-globin (HBA1) proteins from NCBI Protein and pick TARGET distinct species.
-
-Changes vs previous version:
-  * select_diverse_with_fallback(): if the strict selection yields < TARGET, it relaxes
-    constraints step by step (MAX_PER_ORDER -> 10 -> 20 -> unlimited, then DEDUPE off)
-    instead of silently returning 72 species;
-  * GENE_BAD now also rejects 'si:ch211...' aliases (beta-globin-like in zebrafish);
-  * writes review.tsv with all accepted-but-flagged records (unknown gene symbol).
-"""
 import csv
 import os
 import random
 import re
-import sys
 import time
 from collections import defaultdict
 from io import StringIO
@@ -21,33 +10,26 @@ from Bio import Entrez, SeqIO
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 
-# =========================================================
-# CONFIGURATION
-# =========================================================
-Entrez.email = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get("NCBI_EMAIL", "your_email@example.com"))
+# config
+Entrez.email = "ulencja7777@gmail.com"
 Entrez.tool = "alpha_hemoglobin_downloader"
-if os.environ.get("NCBI_API_KEY"):
-    Entrez.api_key = os.environ["NCBI_API_KEY"]
-PAUSE = 0.12 if getattr(Entrez, "api_key", None) else 0.4
+PAUSE = 0.4
 
 TARGET = 101
 MIN_LENGTH, MAX_LENGTH = 135, 150
-MIN_IDENTITY = 0.35
-MAX_PER_ORDER = 5
-DEDUPE_IDENTICAL = True
 SEED = 1
 
-FASTA_FILE = "hemoglobin_alpha_101.fasta"
-CSV_FILE = "hemoglobin_alpha_101.csv"
-REJECTED_FILE = "rejected.tsv"
-REVIEW_FILE = "review.tsv"
-
-HUMAN_HBA1 = ("MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVN"
-              "FKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR")
+# file names
+FASTA_FILE = "_hemoglobin_alpha_101.fasta"
+CSV_FILE = "_hemoglobin_alpha_101.csv"
+REJECTED_FILE = "_rejected.tsv"
+REVIEW_FILE = "_review.tsv"
 
 BASE = '"hemoglobin subunit alpha"[Protein Name] AND Vertebrata[Organism]'
 QUERIES = [BASE + " AND refseq[filter]", BASE]
 
+
+# regex
 TITLE_OK = re.compile(r"hemoglobin subunit alpha(-1)?")
 AMINO = set("ACDEFGHIKLMNPQRSTVWY")
 
@@ -55,14 +37,12 @@ GENE_ALPHA1_OK = re.compile(r"^(hba1?|hba-a1?|hba-t1|hbaa1|hba1a|hba1b)$", re.IG
 GENE_BAD = re.compile(
     r"(hba2|hba-t2|hba-t3|hba-d|hba-a2|hba-a3|hbaa2|hbaa3|"
     r"hbae\d*|hbba\d*|hbb|hbd|hbg|hbz|hbm|hbq|"
-    r"^loc\d+$|si:ch211)",       # NEW: reject zebrafish beta-like alias
+    r"^loc\d+$|si:ch211)",    
     re.IGNORECASE,
 )
 
 
-# =========================================================
-# HELPERS
-# =========================================================
+# helper functions
 def chunks(x, n):
     for i in range(0, len(x), n):
         yield x[i:i + n]
@@ -81,10 +61,6 @@ def retry(fn, tries=5):
     raise RuntimeError("NCBI is not responding - try again later")
 
 
-def is_refseq(acc):
-    return acc[:3] in ("NP_", "XP_")
-
-
 def protein_name(title):
     return title.rsplit(" [", 1)[0].strip().lower()
 
@@ -95,101 +71,22 @@ def title_ok(title):
 
 def gene_is_alpha1(gene):
     if not gene or gene == "NA":
-        return True, "no gene symbol (accepted, sequence already validated)"
+        return True, "no gene symbol"
     g = gene.strip()
     if GENE_BAD.search(g):
         return False, f"gene symbol '{g}' is paralog/non-alpha-1"
     if GENE_ALPHA1_OK.match(g):
         return True, ""
-    return True, f"unknown gene symbol '{g}' (accepted, sequence validated)"
+    return True, f"unknown gene symbol '{g}'"
 
 
-def identity(ref, seq):
-    gap = -2
-    prev = [(j * gap, 0) for j in range(len(seq) + 1)]
-    for i in range(1, len(ref) + 1):
-        cur = [(i * gap, 0)]
-        for j in range(1, len(seq) + 1):
-            same = ref[i - 1] == seq[j - 1]
-            d = (prev[j - 1][0] + (2 if same else -1), prev[j - 1][1] + same)
-            u = (prev[j][0] + gap, prev[j][1])
-            l = (cur[j - 1][0] + gap, cur[j - 1][1])
-            cur.append(max(d, u, l))
-        prev = cur
-    return prev[-1][1] / len(ref)
-
-
+# first filter
 def check_sequence(seq):
     if not set(seq) <= AMINO:
-        return False, "non-standard symbols", 0.0
+        return False, "non-standard symbols"
     if not MIN_LENGTH <= len(seq) <= MAX_LENGTH:
-        return False, "length", 0.0
-    if seq[0] != "M":
-        return False, "no M at start", 0.0
-    if not re.search(r"KTY[FY]", seq):
-        return False, "no globin motif KTYF/KTYY", 0.0
-    ident = identity(HUMAN_HBA1, seq)
-    if ident < MIN_IDENTITY:
-        return False, f"identity to human HBA1 {ident:.2f} < {MIN_IDENTITY}", ident
-    return True, "", ident
-
-
-def _select_diverse_once(valid, target, max_per_order, dedupe, rng):
-    """One pass of the diversity selection (one species per genus, round-robin by order)."""
-    by_genus = defaultdict(list)
-    for v in valid:
-        by_genus[v["genus"]].append(v)
-    per_genus = [rng.choice(sorted(g, key=lambda v: v["species"])) for _, g in sorted(by_genus.items())]
-    groups = defaultdict(list)
-    for v in per_genus:
-        groups[(v["class"], v["order"])].append(v)
-    for g in groups.values():
-        rng.shuffle(g)
-    keys = sorted(groups)
-    rng.shuffle(keys)
-    chosen, seen, taken = [], set(), defaultdict(int)
-    progress = True
-    while len(chosen) < target and progress:
-        progress = False
-        for k in keys:
-            if len(chosen) >= target:
-                break
-            if taken[k] >= max_per_order:
-                continue
-            while groups[k]:
-                v = groups[k].pop()
-                if dedupe and v["seq"] in seen:
-                    continue
-                chosen.append(v)
-                seen.add(v["seq"])
-                taken[k] += 1
-                progress = True
-                break
-    return chosen
-
-
-def select_diverse_with_fallback(valid, target, rng):
-    """Try strict -> relaxed settings until we reach TARGET or run out of species."""
-    attempts = [
-        (MAX_PER_ORDER, DEDUPE_IDENTICAL, "strict (MAX_PER_ORDER=%d, dedupe=%s)" % (MAX_PER_ORDER, DEDUPE_IDENTICAL)),
-        (10, True,  "relaxed 1 (MAX_PER_ORDER=10, dedupe=True)"),
-        (20, True,  "relaxed 2 (MAX_PER_ORDER=20, dedupe=True)"),
-        (10 ** 6, True, "relaxed 3 (no order cap, dedupe=True)"),
-        (10 ** 6, False, "relaxed 4 (no order cap, dedupe=False)"),
-    ]
-    best = []
-    for cap, dedupe, label in attempts:
-        # use a fresh RNG seeded the same way for reproducibility across attempts
-        r = random.Random(SEED)
-        chosen = _select_diverse_once(valid, target, cap, dedupe, r)
-        print(f"  selection attempt {label}: {len(chosen)} species")
-        if len(chosen) > len(best):
-            best = chosen
-        if len(chosen) >= target:
-            print(f"  -> using attempt: {label}")
-            return chosen
-    print(f"  -> best attempt yields {len(best)} species (target {target})")
-    return best
+        return False, "length"
+    return True, ""
 
 
 # =========================================================
@@ -302,38 +199,34 @@ def main():
     with_info = filtered
 
     tax = fetch_taxonomy({c["taxid"] for c in with_info})
-    best = {}
+    valid = []
     for c in with_info:
         t = tax.get(c["taxid"])
         if not t:
             rejected.append((c["acc"], c["title"], "no species/genus or not Chordata")); continue
         c.update(t)
-        cur = best.get(t["species"])
-        if cur is None or (not is_refseq(cur["acc"]), cur["acc"]) > (not is_refseq(c["acc"]), c["acc"]):
-            best[t["species"]] = c
-    print(f"unique species (candidates): {len(best)}")
-
-    valid = []
-    for c in best.values():
-        ok, why, ident = check_sequence(c["seq"])
+        ok, why = check_sequence(c["seq"])
         if not ok:
             rejected.append((c["acc"], c["title"], why)); continue
-        c["ident"] = ident
         valid.append(c)
-    print(f"species with validated sequence: {len(valid)}")
+    print(f"records with validated sequence: {len(valid)}")
 
-    chosen = select_diverse_with_fallback(valid, TARGET, rng)
+    by_species = defaultdict(list)
+    for c in valid:
+        by_species[c["species"]].append(c)
+    selected_species = rng.sample(sorted(by_species), k=min(TARGET, len(by_species)))
+    chosen = [rng.choice(by_species[species]) for species in selected_species]
 
     with open(FASTA_FILE, "w") as f:
-        SeqIO.write([SeqRecord(Seq(v["seq"]), id=re.sub(r"[^A-Za-z0-9_]", "_", v["species"].replace(" ", "_")),
-                               description="") for v in chosen], f, "fasta")
+        SeqIO.write([SeqRecord(Seq(v["seq"]), id=v["acc"], description=v["species"])
+                     for v in chosen], f, "fasta")
     with open(CSV_FILE, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["Species", "Accession", "Description", "Length", "TaxId", "Class", "Order", "Family",
-                    "Genus", "Gene", "Identity_to_human_HBA1"])
+                    "Genus", "Gene"])
         for v in chosen:
             w.writerow([v["species"], v["acc"], f'{v["acc"]} {v["title"]}', len(v["seq"]), v["taxid"],
-                        v["class"], v["order"], v["family"], v["genus"], v["gene"], f'{v["ident"]:.3f}'])
+                        v["class"], v["order"], v["family"], v["genus"], v["gene"]])
     with open(REJECTED_FILE, "w", encoding="utf-8") as f:
         f.write("accession\ttitle\treason\n")
         for r in rejected:
@@ -344,7 +237,8 @@ def main():
             f.write("\t".join(r) + "\n")
 
     print("\n" + "=" * 50)
-    print(f"Selected {len(chosen)} species (target: {TARGET}); FASTA: {FASTA_FILE}; CSV: {CSV_FILE}")
+    print(f"Selected {len(chosen)} species from {len(by_species)} with valid records "
+          f"(target: {TARGET}); FASTA: {FASTA_FILE}; CSV: {CSV_FILE}")
     by_class = defaultdict(int)
     for v in chosen:
         by_class[v["class"]] += 1
@@ -352,8 +246,7 @@ def main():
     if flagged:
         print(f"NOTE: {len(flagged)} accepted records with unknown gene symbol -> see {REVIEW_FILE}")
     if len(chosen) < TARGET:
-        print(f"WARNING: only {len(chosen)} species after all fallbacks "
-              f"(see {REJECTED_FILE}). You may need to lower MIN_IDENTITY or add UniProt.")
+        print(f"WARNING: only {len(chosen)} species passed all filters (see {REJECTED_FILE}).")
 
 
 if __name__ == "__main__":
