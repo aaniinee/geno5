@@ -3,15 +3,31 @@ library(ggplot2)
 library(ggtree)
 
 # ===== USTAWIENIA =====
-PLIK_DRZEWA <- "../make_trees/tree_ML/tree.treefile"
+# ML
+# PLIK_DRZEWA <- "../make_trees/tree_ML/tree.treefile"
+# PLIK_WYNIK  <- "drzewo_ML.pdf"
+# TITLE <- "DRZEWO ML"
+# MP
+PLIK_DRZEWA <- "../make_trees/tree_MP.nex"
+PLIK_WYNIK  <- "drzewo_MP.pdf"
+TITLE <- "DRZEWO MP"
+# # NJ
+# PLIK_DRZEWA <- "../make_trees/tree_NJ.nwk"
+# PLIK_WYNIK  <- "drzewo_NJ.pdf"
+# TITLE <- "DRZEWO NJ"
+
 PLIK_CSV    <- "../generate_101/hemoglobin_alpha_101.csv"
-PLIK_WYNIK  <- "drzewo_ML.pdf"
 OUTGROUP    <- NULL     # numer Accession grupy zewnętrznej
 DLUGOSCI    <- TRUE     # FALSE = kladogram (bez długości gałęzi)
 # ======================
 
 # drzewo
-tree <- read.tree(PLIK_DRZEWA)
+tree <- if (grepl("\\.nex(us)?$", PLIK_DRZEWA, ignore.case = TRUE)) {
+  read.nexus(PLIK_DRZEWA)
+} else {
+  read.tree(PLIK_DRZEWA)
+}
+if (inherits(tree, "multiPhylo")) tree <- consensus(tree, p = 0.5)
 if (!is.null(OUTGROUP)) tree <- root(tree, outgroup = OUTGROUP, resolve.root = TRUE)
 
 # taksonomia (liście drzewa to numery Accession)
@@ -33,7 +49,6 @@ kolory <- setNames(
   rodziny)
 
 # rysunek
-# rysunek
 p <- if (DLUGOSCI) ggtree(tree) else ggtree(tree, branch.length = "none")
 p <- p %<+% meta +
   geom_tippoint(aes(color = Family), size = 2) +
@@ -46,17 +61,20 @@ p <- p %<+% meta +
   scale_color_manual(values = kolory, name = "Rodzina") +
   annotation_custom(
     grid::textGrob(
-      "DRZEWO ML  ",
-      x = grid::unit(1, "npc"),
-      y = grid::unit(1, "npc"),
+      TITLE,
+      x = grid::unit(0.99, "npc"),
+      y = grid::unit(0.99, "npc"),
       just = c("right", "top"),
-      gp = grid::gpar(fontsize = 30, fontface = "bold")
+      gp = grid::gpar(fontsize = 24, fontface = "bold")
     )
   ) +
-theme(legend.position = "none") +
+  theme(
+    legend.position = "none",
+    plot.margin = ggplot2::margin(t = 5, r = 5, b = 5, l = 5)
+  ) +
   hexpand(0.8)
 
-ggsave(PLIK_WYNIK, p, width = 18,
+ggsave(PLIK_WYNIK, p, width = 9.5,
        height = max(6, Ntip(tree) * 0.15), limitsize = FALSE)
 
 # ggsave(PLIK_WYNIK, p, width = 12,

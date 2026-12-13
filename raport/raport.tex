@@ -40,7 +40,7 @@ W pierwszym kroku, pobieram Id sekwencji pasujących do zapytań (\func{search_i
     \item "hemoglobin subunit alpha"[Protein Name] AND Vertebrata[Organism]
     \item "hemoglobin subunit alpha"[Protein Name] AND Vertebrata[Organism] AND refseq[filter]
 \end{itemize}
-W ten sposób otrzymuję potencjalnych kandydatów: (todo numer).\\
+W ten sposób otrzymuję potencjalnych kandydatów: 1758 rekordów.\\
 W następnym kroku, dla tych rekordów pobieram wstępne streszczenie (\func{fetch_ids}), które pomoże nam wykonać pierwsze filtrowanie: sprawdzamy czy długość jest z przedziału $(135, 150)$, oraz czy tytuł zawiera "hemoglobin subunit alpha". \\
 Dla pozostawionych sekwencji pobieramy dodatkowe informacje; nazwę genu oraz taxid, które użyjemy przy kolejnym filtrowaniu (\func{fetch_genbank}). W tym kroku będziemy odrzucać wszystkie sekwencje dla których nie udało nam się pobrać tych informacji, oraz te które mają błędną nazwę genu (\func{GENE_BAD}). Przykładowo, odrzucimy: hba2, hba-t2, hba-t3, hba-d, hba-a2, hba-a3, hbaa2, hbaa3, hbae, hbae1, hbae2, hbba, hbba1, hbba2, hbb, hbd, hbg, hbz, hbm, hbq.\\
 Dla przefiltrowanych sekwencji pobieramy taksonomię (\func{fetch_taxonomy}), oraz sprawdzamy ostatnie filtrowanie: czy pobrane sekwencje są sekwencjami aminokwasów. \\
@@ -64,9 +64,22 @@ Wynikowy plik uliniowionych sekwencji wypisywany do pliku {\color{code}{alignmen
 
 \subsection*{Tworzenie drzew}
 \subsubsection*{Drzewo NJ}
-Drzewo NJ tworzymy plikiem {\color{code}{build\_nj\_mp.py}} który korzystając z biblioteki biopython generuje drzewa NJ i zapisuje je w pliku o rozszerzeniu .nwk
+Drzewo NJ tworzymy plikiem {\color{code}{build\_nj.py}} który korzystając z biblioteki biopython (\func{DistanceTreeConstructor()}) generuje drzewa NJ i zapisuje je w pliku newick.
 \subsubsection*{Drzewo MP}
-Drzewo MP generujemy za pomocą programu PAUP*4, 
+Drzewo MP generujemy za pomocą programu PAUP*4, najpierw zamieniając uliniowienie na plik NEXUS, następnie uruchamiam heurystyczne wyszukiwanie drzew maximal parsimony, zapisuję je w pliku również o rozszerzeniu NEXUS.\\
+\begin{quote}
+\color{code}\ttfamily
+% tonexus from=alignment.fasta to=alignment.nex datatype=protein format=fasta;\\
+% execute alignment.nex;\\
+% set criterion=parsimony;\\
+% hsearch addseq=random nreps=10 swap=spr;\\
+% savetrees file=tree\_MP.nex brlens=yes;
+execute alignment.nex;\\
+set criterion=parsimony;\\
+set maxtrees=10000 increase=no;\\
+hsearch addseq=random nreps=10 swap=spr nchuck=100 chuckscore=1;\\
+savetrees file=tree_MP.nex brlens=yes;\\
+\end{quote}
 \subsubsection*{Drzewo ML}
 Drzewo ML, które generowane jest przez IQ-TREE komendą\\
 
@@ -74,13 +87,6 @@ iqtree2 -s alignment.fasta -m MFP -B 1000 -T 4 --prefix tree\_ML\\
 \\
 zapisujemy do pliku o rozszerzeniu .treefile.\\
 
-\section*{Obrazki drzew}
-obrazki zostały wygenerowane przez biblioteki toytree oraz toyplot
-\includepdf[pages=-]{drzewo_ML.pdf}
-
-\includepdf[pages=-]{drzewo_MP.pdf}
-
-\includepdf[pages=-]{drzewo_NJ.pdf}
 
 % todo rysunek
 
@@ -89,7 +95,17 @@ obrazki zostały wygenerowane przez biblioteki toytree oraz toyplot
 
 
 \section*{Porównanie Drzew}
+\subsection*{odległość Robinsona-Fouldsa}
 
+\subsection*{Obrazki drzew}
+obrazki zostały wygenerowane poprzez R.
+\includepdf[pages=-]{drzewo_ML.pdf}
+
+\includepdf[pages=-]{drzewo_MP.pdf}
+
+\includepdf[pages=-]{drzewo_NJ.pdf}
+
+\subsection*{Zgodność z taksonomią}
 W porównaniu, sprawdziłam czy te same rodziny gatunków generują w drzewach klastry. W poniższej tabeli umieściłam rodziny które wśród 101 sekwencji mają co najmniej 2 elementy
 \begin{table}[htbp]
 \centering
@@ -121,6 +137,8 @@ Vespertilionidae   & 3  & \checkmark & \checkmark & \checkmark  \\
 \end{tabular}
 \end{table}
 
+
+\subsection*{}
 
 \section*{Użycie AI}
 AI użyte zostało w pomocy w użyciu API biblioteki biopython, generowarowaniu kodu, oraz znalezienia narzędzi do uliniowienia oraz stworzenia rysunków drzew.

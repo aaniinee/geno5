@@ -1,8 +1,14 @@
 import csv, os
 from Bio import Phylo
+from Bio.Phylo.Consensus import majority_consensus
 
-TREES = {"ML": "tree_ML.treefile", "NJ": "tree_NJ.nwk", "MP": "tree_MP.nwk"}
-CSV_FILE = "hemoglobin_alpha_101.csv"
+ML_TREE = "../make_trees/tree_ML/tree.treefile"
+MP_TREE = "../make_trees/tree_MP.nex"
+NJ_TREE = "../make_trees/tree_NJ.nwk"
+
+
+TREES = {"ML": ML_TREE, "NJ": NJ_TREE, "MP": MP_TREE}
+CSV_FILE = "../generate_101/hemoglobin_alpha_101.csv"
 REPORT = "taxonomy_comparison_all.txt"
 
 # --- Wczytaj CSV: mapowanie accession -> (species, family, order) ---
@@ -28,7 +34,13 @@ def is_monophyletic(tree, species_set):
     return False
 
 def analyze_tree(path):
-    tree = Phylo.read(path, "newick")
+    if path.lower().endswith((".nex", ".nexus")):
+        trees = list(Phylo.parse(path, "nexus"))
+        if not trees:
+            raise ValueError(f"No trees found in {path}")
+        tree = majority_consensus(trees, cutoff=0.5)
+    else:
+        tree = Phylo.read(path, "newick")
     # Przemianuj liście: accession -> species
     renamed = 0
     for t in tree.get_terminals():

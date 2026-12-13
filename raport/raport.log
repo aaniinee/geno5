@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.2.24)  13 DEC 2026 16:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.2.24)  13 DEC 2026 20:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -398,7 +398,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 60--63
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 67--70
+Overfull \hbox (20.81573pt too wide) in paragraph at lines 67--68
+\OT4/cmr/m/n/10 Drzewo NJ two-rzy-my pli-kiem []bu-ild[]nj.py[] któ-ry ko-rzy-s
+ta-j¡c z bi-blio-te-ki bio-py-thon ([]\OT4/cmtt/m/n/10 DistanceTreeConstructor(
+)[]\OT4/cmr/m/n/10 )
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 69--70
 
  []
 
@@ -408,106 +415,82 @@ Underfull \hbox (badness 10000) in paragraph at lines 67--70
 pData/Local/Programs/MiKTeX/fonts/enc/dvips/pl/plrm.enc}{C:/Users/Ula/AppData/L
 ocal/Programs/MiKTeX/fonts/enc/dvips/pl/pltt.enc}{C:/Users/Ula/AppData/Local/Pr
 ograms/MiKTeX/fonts/enc/dvips/pl/plmi.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 71--74
+Underfull \hbox (badness 10000) in paragraph at lines 79--80
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 71--74
+Underfull \hbox (badness 10000) in paragraph at lines 81--84
 
  []
 
-<drzewo_ML.pdf, id=12, 602.25pt x 1806.75pt>
+
+Underfull \hbox (badness 10000) in paragraph at lines 81--84
+
+ []
+
+<drzewo_ML.pdf, id=13, 686.565pt x 1094.0875pt>
 File: drzewo_ML.pdf Graphic file (type pdf)
 <use drzewo_ML.pdf>
-Package pdftex.def Info: drzewo_ML.pdf  used on input line 77.
-(pdftex.def)             Requested size: 602.24852pt x 1806.7456pt.
-<drzewo_ML.pdf, id=14, page=1, 602.25pt x 1806.75pt>
+Package pdftex.def Info: drzewo_ML.pdf  used on input line 87.
+(pdftex.def)             Requested size: 686.56332pt x 1094.08482pt.
+<drzewo_ML.pdf, id=15, page=1, 686.565pt x 1094.0875pt>
 File: drzewo_ML.pdf Graphic file (type pdf)
 <use drzewo_ML.pdf, page 1>
-Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 77.
-(pdftex.def)             Requested size: 602.24852pt x 1806.7456pt.
+Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 87.
+(pdftex.def)             Requested size: 686.56332pt x 1094.08482pt.
 File: drzewo_ML.pdf Graphic file (type pdf)
 <use drzewo_ML.pdf, page 1>
-Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 77.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 87.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
 [2]
 File: drzewo_ML.pdf Graphic file (type pdf)
 <use drzewo_ML.pdf, page 1>
-Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 77.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 87.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
 File: drzewo_ML.pdf Graphic file (type pdf)
 <use drzewo_ML.pdf, page 1>
-Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 77.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 87.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
 File: drzewo_ML.pdf Graphic file (type pdf)
 <use drzewo_ML.pdf, page 1>
-Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 77.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_ML.pdf , page1 used on input line 87.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
  [3
 
  <./drzewo_ML.pdf>]
-<drzewo_MP.pdf, id=23, 602.25pt x 1806.75pt>
-File: drzewo_MP.pdf Graphic file (type pdf)
-<use drzewo_MP.pdf>
-Package pdftex.def Info: drzewo_MP.pdf  used on input line 79.
-(pdftex.def)             Requested size: 602.24852pt x 1806.7456pt.
-<drzewo_MP.pdf, id=25, page=1, 602.25pt x 1806.75pt>
-File: drzewo_MP.pdf Graphic file (type pdf)
-<use drzewo_MP.pdf, page 1>
-Package pdftex.def Info: drzewo_MP.pdf , page1 used on input line 79.
-(pdftex.def)             Requested size: 602.24852pt x 1806.7456pt.
-File: drzewo_MP.pdf Graphic file (type pdf)
-<use drzewo_MP.pdf, page 1>
-Package pdftex.def Info: drzewo_MP.pdf , page1 used on input line 79.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
-File: drzewo_MP.pdf Graphic file (type pdf)
-<use drzewo_MP.pdf, page 1>
-Package pdftex.def Info: drzewo_MP.pdf , page1 used on input line 79.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
-File: drzewo_MP.pdf Graphic file (type pdf)
-<use drzewo_MP.pdf, page 1>
-Package pdftex.def Info: drzewo_MP.pdf , page1 used on input line 79.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
-File: drzewo_MP.pdf Graphic file (type pdf)
-<use drzewo_MP.pdf, page 1>
-Package pdftex.def Info: drzewo_MP.pdf , page1 used on input line 79.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
- [4
-
- <./drzewo_MP.pdf>]
-<drzewo_NJ.pdf, id=31, 602.25pt x 1806.75pt>
+<drzewo_NJ.pdf, id=28, 686.565pt x 1094.0875pt>
 File: drzewo_NJ.pdf Graphic file (type pdf)
 <use drzewo_NJ.pdf>
-Package pdftex.def Info: drzewo_NJ.pdf  used on input line 81.
-(pdftex.def)             Requested size: 602.24852pt x 1806.7456pt.
-<drzewo_NJ.pdf, id=33, page=1, 602.25pt x 1806.75pt>
+Package pdftex.def Info: drzewo_NJ.pdf  used on input line 91.
+(pdftex.def)             Requested size: 686.56332pt x 1094.08482pt.
+<drzewo_NJ.pdf, id=30, page=1, 686.565pt x 1094.0875pt>
 File: drzewo_NJ.pdf Graphic file (type pdf)
 <use drzewo_NJ.pdf, page 1>
-Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 81.
-(pdftex.def)             Requested size: 602.24852pt x 1806.7456pt.
+Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 91.
+(pdftex.def)             Requested size: 686.56332pt x 1094.08482pt.
 File: drzewo_NJ.pdf Graphic file (type pdf)
 <use drzewo_NJ.pdf, page 1>
-Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 81.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 91.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
 File: drzewo_NJ.pdf Graphic file (type pdf)
 <use drzewo_NJ.pdf, page 1>
-Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 81.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 91.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
 File: drzewo_NJ.pdf Graphic file (type pdf)
 <use drzewo_NJ.pdf, page 1>
-Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 81.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
+Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 91.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
 File: drzewo_NJ.pdf Graphic file (type pdf)
 <use drzewo_NJ.pdf, page 1>
-Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 81.
-(pdftex.def)             Requested size: 265.0919pt x 795.27573pt.
- [5
+Package pdftex.def Info: drzewo_NJ.pdf , page1 used on input line 91.
+(pdftex.def)             Requested size: 498.89401pt x 795.02116pt.
+ [4
 
  <./drzewo_NJ.pdf>]
 LaTeX Font Info:    External font `plex10' loaded for size
-(Font)              <9> on input line 97.
- [6{C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/pl/plms.enc}] (r
+(Font)              <9> on input line 107.
+ [5{C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/pl/plms.enc}] (r
 aport.aux)
  ***********
 LaTeX2e <2025-11-01>
@@ -515,27 +498,28 @@ L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 4916 strings out of 467871
- 74527 string characters out of 5419344
+ 4908 strings out of 467871
+ 74302 string characters out of 5419344
  490514 words of memory out of 5000000
- 33699 multiletter control sequences out of 15000+600000
- 642037 words of font info for 83 fonts, out of 8000000 for 9000
+ 33690 multiletter control sequences out of 15000+600000
+ 642543 words of font info for 84 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  68i,17n,90p,521b,459s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Ula\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm10
 00.pk><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/s
 ymbols/msam10.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/publi
-c/pl/plbx12.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/
-pl/plbx9.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/
-plmi10.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/pl
-r10.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr12
-.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr17.pf
-b><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr9.pfb><C
-:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plsy9.pfb><C:/U
-sers/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/pltt10.pfb>
-Output written on raport.pdf (6 pages, 111221 bytes).
+c/pl/plbx10.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/
+pl/plbx12.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl
+/plbx9.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/pl
+mi10.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr1
+0.pfb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr12.p
+fb><C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr17.pfb>
+<C:/Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plr9.pfb><C:/
+Users/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/plsy9.pfb><C:/Use
+rs/Ula/AppData/Local/Programs/MiKTeX/fonts/type1/public/pl/pltt10.pfb>
+Output written on raport.pdf (5 pages, 138146 bytes).
 PDF statistics:
- 95 PDF objects out of 1000 (max. 8388607)
+ 100 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 46 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 31 words of extra memory for PDF output out of 10000 (max. 10000000)
 

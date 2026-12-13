@@ -2,8 +2,12 @@ import os, csv
 from Bio import Phylo
 
 CSV_FILE = "hemoglobin_alpha_101.csv"
-TREES = {"ML": "tree_ML.treefile", "NJ": "tree_NJ.nwk", "MP": "tree_MP.nwk"}
+ML_TREE = "../make_trees/tree_ML/tree.treefile"
+MP_TREE = ""
+NJ_TREE = "../make_trees/tree_NJ.nwk"
 
+
+TREES = {"ML": ML_TREE, "NJ": NJ_TREE, "MP": MP_TREE}
 print("=== 1. Czy pliki istnieją? ===")
 for f in [CSV_FILE] + list(TREES.values()):
     print(f"  {f}: {'✅' if os.path.exists(f) else '❌ BRAK'}")

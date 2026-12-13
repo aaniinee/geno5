@@ -6,21 +6,19 @@ RODZINY
 ----------------------------------------------------------------------
 Nazwa                       N   ML   NJ   MP   Zgodność
 Acipenseridae               2   ✅    ✅    ✅    wszystkie zgodne
-Bathyergidae                2   ❌    ❌    ❌    wszystkie niezgodne
-Bovidae                     9   ❌    ❌    ❌    wszystkie niezgodne
+Bathyergidae                2   ✅    ✅    ✅    wszystkie zgodne
+Bovidae                    10   ❌    ❌    ❌    wszystkie niezgodne
 Camelidae                   2   ✅    ✅    ✅    wszystkie zgodne
-Cercopithecidae             8   ❌    ❌    ❌    wszystkie niezgodne
-Dugongidae                  2   ✅    ✅    ✅    wszystkie zgodne
-Equidae                     2   ✅    ✅    ✅    wszystkie zgodne
-Felidae                     5   ✅    ✅    ✅    wszystkie zgodne
-Hipposideridae              2   ❌    ❌    ❌    wszystkie niezgodne
-Hominidae                   4   ✅    ✅    ✅    wszystkie zgodne
-Leuciscidae                 2   ❌    ❌    ❌    wszystkie niezgodne
+Cercopithecidae             8   ✅    ❌    ❌    rozbieżne między metodami
+Cricetidae                  3   ✅    ❌    ✅    rozbieżne między metodami
+Delphinidae                 2   ✅    ✅    ✅    wszystkie zgodne
+Felidae                     6   ✅    ✅    ✅    wszystkie zgodne
+Hipposideridae              3   ❌    ❌    ❌    wszystkie niezgodne
+Hominidae                   3   ✅    ✅    ❌    rozbieżne między metodami
 Mustelidae                  2   ❌    ✅    ✅    rozbieżne między metodami
 Phyllostomidae              2   ✅    ✅    ✅    wszystkie zgodne
 Rhinolophidae               2   ❌    ❌    ❌    wszystkie niezgodne
-Salmonidae                  2   ✅    ✅    ✅    wszystkie zgodne
-Sciuridae                   3   ✅    ✅    ✅    wszystkie zgodne
+Sciuridae                   7   ❌    ❌    ❌    wszystkie niezgodne
 Vespertilionidae            3   ✅    ✅    ✅    wszystkie zgodne
 
 RZĘDY
@@ -31,11 +29,8 @@ Afrosoricida                2   ✅    ✅    ✅    wszystkie zgodne
 Artiodactyla               17   ❌    ❌    ❌    wszystkie niezgodne
 Carnivora                  10   ✅    ✅    ✅    wszystkie zgodne
 Chiroptera                 12   ❌    ❌    ❌    wszystkie niezgodne
-Crocodylia                  2   ❌    ✅    ✅    rozbieżne między metodami
-Cypriniformes               5   ❌    ❌    ❌    wszystkie niezgodne
-Perissodactyla              2   ✅    ✅    ✅    wszystkie zgodne
-Primates                   14   ✅    ❌    ❌    rozbieżne między metodami
-Rodentia                   10   ❌    ❌    ❌    wszystkie niezgodne
-Salmoniformes               2   ✅    ✅    ✅    wszystkie zgodne
-Siluriformes                2   ❌    ❌    ❌    wszystkie niezgodne
-Sirenia                     3   ✅    ✅    ✅    wszystkie zgodne
+Cypriniformes               4   ❌    ❌    ❌    wszystkie niezgodne
+Eulipotyphla                2   ✅    ❌    ❌    rozbieżne między metodami
+Primates                   13   ✅    ❌    ✅    rozbieżne między metodami
+Rodentia                   19   ❌    ❌    ❌    wszystkie niezgodne
+Sirenia                     2   ✅    ✅    ✅    wszystkie zgodne
