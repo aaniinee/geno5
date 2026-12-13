@@ -1,948 +1,949 @@
 accession	title	note
-CAR4099640.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol (accepted, sequence already validated)
-CAR4096303.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol (accepted, sequence already validated)
-CAR4096299.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol (accepted, sequence already validated)
-CAR4096297.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol (accepted, sequence already validated)
-KAO3283000.1	hemoglobin subunit alpha [Crocodylus niloticus]	no gene symbol (accepted, sequence already validated)
-KAO2956485.1	hemoglobin subunit alpha [Amblysomus hottentotus]	no gene symbol (accepted, sequence already validated)
-KAO2452722.1	hemoglobin subunit alpha [Equus caballus]	no gene symbol (accepted, sequence already validated)
-KAO1757966.1	hemoglobin subunit alpha [Salmo salar]	no gene symbol (accepted, sequence already validated)
-KAO1757965.1	hemoglobin subunit alpha [Salmo salar]	no gene symbol (accepted, sequence already validated)
-KAO1394993.1	hemoglobin subunit alpha [Oncorhynchus mykiss]	no gene symbol (accepted, sequence already validated)
-KAO0911957.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol (accepted, sequence already validated)
-KAO0911948.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol (accepted, sequence already validated)
-KAO0112090.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol (accepted, sequence already validated)
-KAO0112088.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol (accepted, sequence already validated)
-KAN8327253.1	hemoglobin subunit alpha [Rhinolophus perniger lanosus]	no gene symbol (accepted, sequence already validated)
-KAN7995986.1	hemoglobin subunit alpha [Tupaia tana]	no gene symbol (accepted, sequence already validated)
-KAN7637639.1	hemoglobin subunit alpha [Antrozous pallidus]	no gene symbol (accepted, sequence already validated)
-KAN7591452.1	hemoglobin subunit alpha [Artibeus intermedius]	no gene symbol (accepted, sequence already validated)
-KAN7590428.1	hemoglobin subunit alpha [Artibeus intermedius]	no gene symbol (accepted, sequence already validated)
-KAN7588580.1	hemoglobin subunit alpha [Molossus alvarezi]	no gene symbol (accepted, sequence already validated)
-KAN7588205.1	hemoglobin subunit alpha [Molossus alvarezi]	no gene symbol (accepted, sequence already validated)
-KAN7441022.1	hemoglobin subunit alpha [Corynorhinus townsendii]	no gene symbol (accepted, sequence already validated)
-KAN7423231.1	hemoglobin subunit alpha [Dasyurus maculatus]	no gene symbol (accepted, sequence already validated)
-KAN7207823.1	hemoglobin subunit alpha [Heterohyrax brucei]	no gene symbol (accepted, sequence already validated)
-KAN7176091.1	hemoglobin subunit alpha [Inia geoffrensis]	no gene symbol (accepted, sequence already validated)
-KAN7175011.1	hemoglobin subunit alpha [Inia geoffrensis]	no gene symbol (accepted, sequence already validated)
-KAN7143667.1	hemoglobin subunit alpha [Artibeus lituratus]	no gene symbol (accepted, sequence already validated)
-KAN7050025.1	hemoglobin subunit alpha [Monodon monoceros]	no gene symbol (accepted, sequence already validated)
-KAN7049773.1	hemoglobin subunit alpha [Monodon monoceros]	no gene symbol (accepted, sequence already validated)
-KAN7009392.1	hemoglobin subunit alpha [Cyprinella venusta]	no gene symbol (accepted, sequence already validated)
-KAN6925788.1	hemoglobin subunit alpha [Peromyscus maniculatus sonoriensis]	no gene symbol (accepted, sequence already validated)
-KAN3997615.1	hemoglobin subunit alpha [Coilia mystus]	no gene symbol (accepted, sequence already validated)
-KAN3862110.1	hemoglobin subunit alpha [Gavialis gangeticus]	no gene symbol (accepted, sequence already validated)
-KAN3831048.1	hemoglobin subunit alpha [Rhinopoma microphyllum]	no gene symbol (accepted, sequence already validated)
-KAN3830381.1	hemoglobin subunit alpha [Rhinopoma microphyllum]	no gene symbol (accepted, sequence already validated)
-KAN3747632.1	hemoglobin subunit alpha [Rhinolophus yonghoiseni]	no gene symbol (accepted, sequence already validated)
-KAN3747631.1	hemoglobin subunit alpha [Rhinolophus yonghoiseni]	no gene symbol (accepted, sequence already validated)
-KAN3586614.1	hemoglobin subunit alpha [Rhinolophus affinis]	no gene symbol (accepted, sequence already validated)
-KAN3586613.1	hemoglobin subunit alpha [Rhinolophus affinis]	no gene symbol (accepted, sequence already validated)
-KAN3558483.1	hemoglobin subunit alpha [Doryrhina cyclops]	no gene symbol (accepted, sequence already validated)
-KAN3407131.1	hemoglobin subunit alpha [Aselliscus stoliczkanus]	no gene symbol (accepted, sequence already validated)
-KAN3381638.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol (accepted, sequence already validated)
-KAN3380810.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol (accepted, sequence already validated)
-KAN3379424.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol (accepted, sequence already validated)
-KAN3378960.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol (accepted, sequence already validated)
-KAN1736160.1	hemoglobin subunit alpha [Threskiornis aethiopicus]	no gene symbol (accepted, sequence already validated)
-KAM9725167.1	hemoglobin subunit alpha [Dama dama]	no gene symbol (accepted, sequence already validated)
-KAM9724820.1	hemoglobin subunit alpha [Dama dama]	no gene symbol (accepted, sequence already validated)
-KAM9584364.1	hemoglobin subunit alpha [Trichechus inunguis]	no gene symbol (accepted, sequence already validated)
-KAM9583892.1	hemoglobin subunit alpha [Trichechus inunguis]	no gene symbol (accepted, sequence already validated)
-KAM9473929.1	hemoglobin subunit alpha [Salvelinus alpinus]	no gene symbol (accepted, sequence already validated)
-KAM9209494.1	hemoglobin subunit alpha [Dugong dugon]	no gene symbol (accepted, sequence already validated)
-KAM9097718.1	hemoglobin subunit alpha [Sarcophilus harrisii]	no gene symbol (accepted, sequence already validated)
-KAM9056750.1	hemoglobin subunit alpha [Megaptera novaeangliae]	no gene symbol (accepted, sequence already validated)
-KAM8951169.1	hemoglobin subunit alpha [Lycaon pictus]	no gene symbol (accepted, sequence already validated)
-KAM8950994.1	hemoglobin subunit alpha [Lycaon pictus]	no gene symbol (accepted, sequence already validated)
-KAM8798483.1	hemoglobin subunit alpha [Eudromia elegans]	no gene symbol (accepted, sequence already validated)
-KAM8779236.1	hemoglobin subunit alpha [Rhynchonycteris naso]	no gene symbol (accepted, sequence already validated)
-KAM8779235.1	hemoglobin subunit alpha [Rhynchonycteris naso]	no gene symbol (accepted, sequence already validated)
-KAM7149459.1	hemoglobin subunit alpha [Molossus nigricans]	no gene symbol (accepted, sequence already validated)
-KAM7149458.1	hemoglobin subunit alpha [Molossus nigricans]	no gene symbol (accepted, sequence already validated)
-KAM6244108.1	hemoglobin subunit alpha [Spheniscus humboldti]	no gene symbol (accepted, sequence already validated)
-KAM5331076.1	hemoglobin subunit alpha [Glossophaga mutica]	no gene symbol (accepted, sequence already validated)
-KAM5331010.1	hemoglobin subunit alpha [Glossophaga mutica]	no gene symbol (accepted, sequence already validated)
-KAM5227256.1	hemoglobin subunit alpha [Ctenodactylus gundi]	no gene symbol (accepted, sequence already validated)
-KAM5198215.1	hemoglobin subunit alpha [Hipposideros larvatus]	no gene symbol (accepted, sequence already validated)
-KAM5197787.1	hemoglobin subunit alpha [Hipposideros larvatus]	no gene symbol (accepted, sequence already validated)
-KAM5131236.1	hemoglobin subunit alpha [Callospermophilus lateralis]	no gene symbol (accepted, sequence already validated)
-KAM4819934.1	hemoglobin subunit alpha [Megascapheus bottae]	no gene symbol (accepted, sequence already validated)
-KAM4813990.1	hemoglobin subunit alpha [Urocitellus parryii]	no gene symbol (accepted, sequence already validated)
-CAK7303612.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol (accepted, sequence already validated)
-CAK7303615.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol (accepted, sequence already validated)
-CAK7303614.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol (accepted, sequence already validated)
-CAK7303613.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol (accepted, sequence already validated)
-CAO2642408.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642402.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642406.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642400.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642401.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642394.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642398.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642393.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-CAO2642392.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol (accepted, sequence already validated)
-GAB5583289.1	hemoglobin subunit alpha [Prionailurus iriomotensis]	no gene symbol (accepted, sequence already validated)
-GAB5583288.1	hemoglobin subunit alpha [Prionailurus iriomotensis]	no gene symbol (accepted, sequence already validated)
-KAL2766675.1	hemoglobin subunit alpha [Daubentonia madagascariensis]	no gene symbol (accepted, sequence already validated)
-XCN22798.1	hemoglobin subunit alpha [Labeo catla]	no gene symbol (accepted, sequence already validated)
-KAK6476109.1	hemoglobin subunit alpha [Huso huso]	no gene symbol (accepted, sequence already validated)
-KAK1881342.1	Hemoglobin subunit alpha [Dissostichus eleginoides]	no gene symbol (accepted, sequence already validated)
-KAI2658537.1	Hemoglobin subunit alpha [Labeo rohita]	no gene symbol (accepted, sequence already validated)
-KAI5932634.1	Hemoglobin subunit alpha [Manis javanica]	unknown gene symbol 'HBA1_0' (accepted, sequence validated)
-KAI5932633.1	Hemoglobin subunit alpha [Manis javanica]	unknown gene symbol 'HBA1_1' (accepted, sequence validated)
-KAI5228811.1	Hemoglobin Subunit Alpha [Manis pentadactyla]	unknown gene symbol 'Hba1_1' (accepted, sequence validated)
-KAI5228810.1	Hemoglobin Subunit Alpha [Manis pentadactyla]	unknown gene symbol 'Hba1_0' (accepted, sequence validated)
-KAI5091576.1	hemoglobin subunit alpha [Silurus meridionalis]	no gene symbol (accepted, sequence already validated)
-KAH0520640.1	Hemoglobin subunit alpha [Microtus ochrogaster]	no gene symbol (accepted, sequence already validated)
-KAH0520614.1	Hemoglobin subunit alpha [Microtus ochrogaster]	no gene symbol (accepted, sequence already validated)
-KAG8508946.1	Hemoglobin subunit alpha [Galemys pyrenaicus]	no gene symbol (accepted, sequence already validated)
-KAG8508945.1	Hemoglobin subunit alpha [Galemys pyrenaicus]	no gene symbol (accepted, sequence already validated)
-KAG8009030.1	Hemoglobin subunit alpha [Nibea albiflora]	unknown gene symbol 'HBA.2' (accepted, sequence validated)
-KAG3259336.1	hemoglobin subunit alpha [Ictidomys tridecemlineatus]	no gene symbol (accepted, sequence already validated)
-KAG1968892.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1968891.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1968889.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1968887.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1968885.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1968883.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1968879.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1929245.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1929239.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAG1929238.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol (accepted, sequence already validated)
-KAF7480744.1	hemoglobin subunit alpha [Marmota monax]	no gene symbol (accepted, sequence already validated)
-KAB1252026.1	Hemoglobin subunit alpha [Camelus dromedarius]	no gene symbol (accepted, sequence already validated)
-KAB1251886.1	Hemoglobin subunit alpha [Camelus dromedarius]	no gene symbol (accepted, sequence already validated)
-KAA0705404.1	Hemoglobin subunit alpha [Triplophysa tibetana]	no gene symbol (accepted, sequence already validated)
-KAA0701543.1	Hemoglobin subunit alpha [Triplophysa tibetana]	no gene symbol (accepted, sequence already validated)
-TWW81524.1	Hemoglobin subunit alpha [Takifugu flavidus]	no gene symbol (accepted, sequence already validated)
-TSK34724.1	Hemoglobin subunit alpha [Bagarius yarrelli]	no gene symbol (accepted, sequence already validated)
-ROL51712.1	Hemoglobin subunit alpha [Anabarilius grahami]	no gene symbol (accepted, sequence already validated)
-ROL51182.1	Hemoglobin subunit alpha [Anabarilius grahami]	no gene symbol (accepted, sequence already validated)
-EGW04355.1	Hemoglobin subunit alpha [Cricetulus griseus]	no gene symbol (accepted, sequence already validated)
-JAQ40509.1	Hemoglobin subunit alpha [Fundulus heteroclitus]	no gene symbol (accepted, sequence already validated)
-EPQ10258.1	Hemoglobin subunit alpha [Myotis brandtii]	no gene symbol (accepted, sequence already validated)
-ELV14359.1	Hemoglobin subunit alpha [Tupaia chinensis]	no gene symbol (accepted, sequence already validated)
-EHB14143.1	Hemoglobin subunit alpha [Heterocephalus glaber]	no gene symbol (accepted, sequence already validated)
-EHB14142.1	Hemoglobin subunit alpha [Heterocephalus glaber]	no gene symbol (accepted, sequence already validated)
-JAG46662.1	Hemoglobin subunit alpha [Crotalus horridus]	no gene symbol (accepted, sequence already validated)
-JAG44492.1	Hemoglobin subunit alpha [Crotalus horridus]	no gene symbol (accepted, sequence already validated)
-KFW67567.1	Hemoglobin subunit alpha [Pygoscelis adeliae]	no gene symbol (accepted, sequence already validated)
-KFQ93185.1	Hemoglobin subunit alpha [Nipponia nippon]	no gene symbol (accepted, sequence already validated)
-KFO34792.1	Hemoglobin subunit alpha [Fukomys damarensis]	no gene symbol (accepted, sequence already validated)
-KFM01003.1	Hemoglobin subunit alpha [Aptenodytes forsteri]	no gene symbol (accepted, sequence already validated)
-JAA96879.1	Hemoglobin subunit alpha [Crotalus horridus]	no gene symbol (accepted, sequence already validated)
-AFM89055.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89053.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89016.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89014.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89012.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88822.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88821.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88820.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88664.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88662.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88660.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88480.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88478.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88477.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90943.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90907.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90885.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90660.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90636.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90594.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90579.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90576.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90465.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90322.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90313.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90298.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90295.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90246.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90205.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90190.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90160.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90146.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90126.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90083.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM90066.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89984.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89925.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89894.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89792.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89708.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89645.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89631.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89541.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89534.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89520.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89519.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89513.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89510.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89507.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89501.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89500.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89499.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89497.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89490.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89486.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89481.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89479.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89477.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89476.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89475.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89473.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89470.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89467.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89461.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89460.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89457.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89448.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89447.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89443.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89433.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89431.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89417.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89407.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89403.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89395.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89391.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89385.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89382.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89381.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89377.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89376.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89370.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89369.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89362.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89352.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89344.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89338.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89335.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89333.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89330.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89329.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89328.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89326.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89323.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89319.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89315.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89310.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89308.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89305.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89304.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89303.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89297.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89295.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89293.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89292.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89291.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89289.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89281.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89271.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89269.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89268.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89267.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89266.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89265.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89264.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89263.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89261.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89259.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89258.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89255.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89250.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89249.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89245.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89243.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89240.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89237.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89232.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89231.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89230.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89219.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89218.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89208.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89207.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89202.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89201.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89199.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89198.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89197.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89192.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89190.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89186.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89181.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89180.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89172.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89171.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89168.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89167.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89163.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89162.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89161.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89160.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89159.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89158.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89155.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89154.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89152.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89150.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89146.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89145.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89141.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89140.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89139.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89138.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89135.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89132.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89131.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89130.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89129.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89127.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89126.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89124.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89119.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89113.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89111.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89109.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89106.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89104.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89103.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89097.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89096.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89095.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89094.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89092.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89091.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89089.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89087.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89086.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89085.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89084.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89083.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89081.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89080.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89078.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89076.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89075.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89074.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89073.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89072.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89070.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89069.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89066.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89065.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89060.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89058.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89050.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89043.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89039.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89038.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89035.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89033.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89031.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89030.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89028.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89027.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89026.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89024.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89020.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89011.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89009.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89008.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89005.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89004.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM89000.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88999.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88998.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88997.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88996.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88995.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88991.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88985.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88984.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88983.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88982.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88979.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88973.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88970.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88967.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88965.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88959.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88958.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88954.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88952.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88950.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88949.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88948.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88945.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88943.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88938.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88937.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88936.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88934.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88933.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88930.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88927.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88926.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88924.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88922.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88921.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88916.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88913.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88908.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88907.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88906.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88905.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88902.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88898.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88897.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88896.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88889.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88888.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88885.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88884.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88881.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88880.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88879.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88878.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88876.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88875.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88874.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88873.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88870.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88867.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88861.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88859.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88858.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88856.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88853.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88852.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88847.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88846.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88845.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88840.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88839.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88837.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88834.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88830.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88829.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88818.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88815.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88814.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88808.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88807.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88805.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88804.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88803.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88800.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88799.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88797.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88793.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88792.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88791.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88790.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88787.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88781.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88780.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88777.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88775.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88773.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88767.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88765.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88764.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88761.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88760.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88759.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88756.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88755.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88754.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88746.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88740.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88738.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88737.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88736.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88735.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88734.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88732.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88731.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88730.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88725.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88722.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88721.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88719.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88718.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88714.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88712.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88711.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88702.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88699.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88696.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88695.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88690.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88687.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88686.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88680.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88679.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88676.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88675.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88672.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88671.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88659.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88653.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88652.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88651.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88648.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88646.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88643.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88636.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88634.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88632.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88629.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88626.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88616.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88615.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88612.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88610.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88603.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88602.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88597.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88590.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88588.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88580.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88579.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88576.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88573.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88572.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88563.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88562.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88560.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88558.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88557.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88555.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88554.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88552.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88548.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88547.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88545.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88543.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88542.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88539.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88537.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88534.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88531.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88529.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88527.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88526.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88523.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88520.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88515.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88514.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88505.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88503.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88502.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88501.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88499.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88487.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88485.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88484.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88483.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88481.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88474.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88473.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88472.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88471.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88466.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88465.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88462.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88461.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88460.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88453.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88452.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88451.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88450.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88447.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88446.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88445.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88444.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88440.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88437.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88433.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88428.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88426.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88425.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88424.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88422.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88421.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88419.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88417.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88414.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88410.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88409.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88406.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88405.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88402.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88401.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88399.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88395.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88394.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88393.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88392.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88389.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88387.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88385.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88384.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88381.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88369.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88363.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88357.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88356.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88355.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88354.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88346.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88338.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88333.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88330.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88328.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88327.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88325.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88321.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88318.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88316.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88314.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88313.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88311.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88309.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88307.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88306.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88303.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88298.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88295.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88294.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88286.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88284.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88283.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88282.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88280.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88277.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88276.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88273.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88272.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88271.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88267.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88266.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88264.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88262.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88261.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88259.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88258.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88257.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88256.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88254.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88253.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88244.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88243.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88241.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88238.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88237.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88234.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88230.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88227.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88224.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88221.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88217.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88211.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88208.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88203.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88202.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88201.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88196.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88194.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88193.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88192.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88188.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88184.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88183.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88182.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88180.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88179.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88178.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88176.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88175.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88172.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88171.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88165.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88160.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88159.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88153.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88152.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88149.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88148.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88146.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88145.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88140.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88133.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88131.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88130.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88129.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88126.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88124.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88122.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88121.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88119.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88117.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88116.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88115.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88114.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88112.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88111.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88110.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88104.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88101.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88099.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88097.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88096.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88089.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88086.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88082.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88077.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88076.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88072.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88069.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88066.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88065.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88063.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88059.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88058.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88047.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88040.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88033.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88031.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88030.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88029.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88025.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88023.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88022.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88020.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88011.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88010.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88007.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88006.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88005.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88002.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM88000.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87997.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87996.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87995.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87994.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87993.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87990.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87986.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87983.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87981.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87980.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87978.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87976.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87975.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87963.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87961.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87960.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87958.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87957.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87955.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87954.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87953.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87952.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87951.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87949.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87947.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87946.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87945.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87944.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87943.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87936.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87933.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87932.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87930.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87929.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87925.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87922.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87920.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87918.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87914.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87913.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87905.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87904.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87899.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87898.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87897.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87894.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87892.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87891.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87886.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87878.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87876.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87871.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87864.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87862.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87859.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87855.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87853.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87852.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87851.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87849.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87843.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87842.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87840.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87838.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87835.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87834.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87831.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87829.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87822.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87820.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87819.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87818.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87816.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87815.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87814.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87813.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87811.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87807.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87800.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87799.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87797.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87796.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87792.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87790.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87787.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87786.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87779.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87778.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87777.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87774.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87773.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87768.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87766.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87764.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87763.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87762.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87761.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87757.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87756.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87752.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87750.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87749.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87744.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87741.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87740.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87738.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87736.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87735.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87733.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87731.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87730.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87569.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87560.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87532.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87526.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87510.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87484.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87459.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87397.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87369.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87351.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87325.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87323.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87318.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87317.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87298.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87290.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87255.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87252.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87190.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87106.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87100.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87048.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM87025.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86861.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86837.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86770.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86714.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86704.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86677.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86498.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86454.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86382.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86371.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86233.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86217.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86209.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86127.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86092.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86065.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86057.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86053.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM86005.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85892.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85835.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85777.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85770.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85765.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85764.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85758.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85747.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85746.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85743.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85723.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85711.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85709.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85708.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85707.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85704.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85699.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85692.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85691.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85685.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85684.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85682.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85680.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85664.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85660.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85658.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85647.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85638.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85636.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85635.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85633.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85624.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85618.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85609.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85592.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85576.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85573.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85570.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85565.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85562.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85560.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85559.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85552.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85545.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85537.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85529.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85524.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85520.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85515.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85510.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85508.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85505.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85501.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85500.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85492.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85491.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85476.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85468.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFM85459.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
-AFK11062.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol (accepted, sequence already validated)
+KAO3548876.1	Hemoglobin subunit alpha [Bos taurus]	no gene symbol
+KAO3548875.1	Hemoglobin subunit alpha [Bos taurus]	no gene symbol
+CAR4099640.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol
+CAR4096303.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol
+CAR4096299.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol
+CAR4096297.1	Hemoglobin subunit alpha [Sarda sarda]	no gene symbol
+KAO3283000.1	hemoglobin subunit alpha [Crocodylus niloticus]	no gene symbol
+KAO2956485.1	hemoglobin subunit alpha [Amblysomus hottentotus]	no gene symbol
+KAO2452722.1	hemoglobin subunit alpha [Equus caballus]	no gene symbol
+KAO1757966.1	hemoglobin subunit alpha [Salmo salar]	no gene symbol
+KAO1757965.1	hemoglobin subunit alpha [Salmo salar]	no gene symbol
+KAO1394993.1	hemoglobin subunit alpha [Oncorhynchus mykiss]	no gene symbol
+KAO0911957.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol
+KAO0911948.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol
+KAO0112090.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol
+KAO0112088.1	hemoglobin subunit alpha [Sus scrofa]	no gene symbol
+KAN8327253.1	hemoglobin subunit alpha [Rhinolophus perniger lanosus]	no gene symbol
+KAN7995986.1	hemoglobin subunit alpha [Tupaia tana]	no gene symbol
+KAN7637639.1	hemoglobin subunit alpha [Antrozous pallidus]	no gene symbol
+KAN7591452.1	hemoglobin subunit alpha [Artibeus intermedius]	no gene symbol
+KAN7590428.1	hemoglobin subunit alpha [Artibeus intermedius]	no gene symbol
+KAN7588580.1	hemoglobin subunit alpha [Molossus alvarezi]	no gene symbol
+KAN7588205.1	hemoglobin subunit alpha [Molossus alvarezi]	no gene symbol
+KAN7441022.1	hemoglobin subunit alpha [Corynorhinus townsendii]	no gene symbol
+KAN7207823.1	hemoglobin subunit alpha [Heterohyrax brucei]	no gene symbol
+KAN7176091.1	hemoglobin subunit alpha [Inia geoffrensis]	no gene symbol
+KAN7175011.1	hemoglobin subunit alpha [Inia geoffrensis]	no gene symbol
+KAN7143667.1	hemoglobin subunit alpha [Artibeus lituratus]	no gene symbol
+KAN7050025.1	hemoglobin subunit alpha [Monodon monoceros]	no gene symbol
+KAN7049773.1	hemoglobin subunit alpha [Monodon monoceros]	no gene symbol
+KAN7009392.1	hemoglobin subunit alpha [Cyprinella venusta]	no gene symbol
+KAN6925788.1	hemoglobin subunit alpha [Peromyscus maniculatus sonoriensis]	no gene symbol
+KAN3997615.1	hemoglobin subunit alpha [Coilia mystus]	no gene symbol
+KAN3862110.1	hemoglobin subunit alpha [Gavialis gangeticus]	no gene symbol
+KAN3831048.1	hemoglobin subunit alpha [Rhinopoma microphyllum]	no gene symbol
+KAN3830381.1	hemoglobin subunit alpha [Rhinopoma microphyllum]	no gene symbol
+KAN3747632.1	hemoglobin subunit alpha [Rhinolophus yonghoiseni]	no gene symbol
+KAN3747631.1	hemoglobin subunit alpha [Rhinolophus yonghoiseni]	no gene symbol
+KAN3586614.1	hemoglobin subunit alpha [Rhinolophus affinis]	no gene symbol
+KAN3586613.1	hemoglobin subunit alpha [Rhinolophus affinis]	no gene symbol
+KAN3558483.1	hemoglobin subunit alpha [Doryrhina cyclops]	no gene symbol
+KAN3407131.1	hemoglobin subunit alpha [Aselliscus stoliczkanus]	no gene symbol
+KAN3381638.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol
+KAN3380810.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol
+KAN3379424.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol
+KAN3378960.1	hemoglobin subunit alpha [Electrophorus electricus]	no gene symbol
+KAN1736160.1	hemoglobin subunit alpha [Threskiornis aethiopicus]	no gene symbol
+KAM9725167.1	hemoglobin subunit alpha [Dama dama]	no gene symbol
+KAM9724820.1	hemoglobin subunit alpha [Dama dama]	no gene symbol
+KAM9584364.1	hemoglobin subunit alpha [Trichechus inunguis]	no gene symbol
+KAM9583892.1	hemoglobin subunit alpha [Trichechus inunguis]	no gene symbol
+KAM9473929.1	hemoglobin subunit alpha [Salvelinus alpinus]	no gene symbol
+KAM9209494.1	hemoglobin subunit alpha [Dugong dugon]	no gene symbol
+KAM9097718.1	hemoglobin subunit alpha [Sarcophilus harrisii]	no gene symbol
+KAM9056750.1	hemoglobin subunit alpha [Megaptera novaeangliae]	no gene symbol
+KAM8951169.1	hemoglobin subunit alpha [Lycaon pictus]	no gene symbol
+KAM8950994.1	hemoglobin subunit alpha [Lycaon pictus]	no gene symbol
+KAM8798483.1	hemoglobin subunit alpha [Eudromia elegans]	no gene symbol
+KAM8779236.1	hemoglobin subunit alpha [Rhynchonycteris naso]	no gene symbol
+KAM8779235.1	hemoglobin subunit alpha [Rhynchonycteris naso]	no gene symbol
+KAM7149459.1	hemoglobin subunit alpha [Molossus nigricans]	no gene symbol
+KAM7149458.1	hemoglobin subunit alpha [Molossus nigricans]	no gene symbol
+KAM6244108.1	hemoglobin subunit alpha [Spheniscus humboldti]	no gene symbol
+KAM5331076.1	hemoglobin subunit alpha [Glossophaga mutica]	no gene symbol
+KAM5331010.1	hemoglobin subunit alpha [Glossophaga mutica]	no gene symbol
+KAM5227256.1	hemoglobin subunit alpha [Ctenodactylus gundi]	no gene symbol
+KAM5198215.1	hemoglobin subunit alpha [Hipposideros larvatus]	no gene symbol
+KAM5197787.1	hemoglobin subunit alpha [Hipposideros larvatus]	no gene symbol
+KAM5131236.1	hemoglobin subunit alpha [Callospermophilus lateralis]	no gene symbol
+KAM4819934.1	hemoglobin subunit alpha [Megascapheus bottae]	no gene symbol
+KAM4813990.1	hemoglobin subunit alpha [Urocitellus parryii]	no gene symbol
+CAK7303612.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol
+CAK7303615.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol
+CAK7303614.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol
+CAK7303613.1	Hemoglobin subunit alpha [Vulpes lagopus]	no gene symbol
+CAO2642408.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642402.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642406.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642400.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642401.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642394.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642398.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642393.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+CAO2642392.1	Hemoglobin subunit alpha [Lemmus lemmus]	no gene symbol
+GAB5583289.1	hemoglobin subunit alpha [Prionailurus iriomotensis]	no gene symbol
+GAB5583288.1	hemoglobin subunit alpha [Prionailurus iriomotensis]	no gene symbol
+KAL2766675.1	hemoglobin subunit alpha [Daubentonia madagascariensis]	no gene symbol
+XCN22798.1	hemoglobin subunit alpha [Labeo catla]	no gene symbol
+KAK6476109.1	hemoglobin subunit alpha [Huso huso]	no gene symbol
+KAK1881342.1	Hemoglobin subunit alpha [Dissostichus eleginoides]	no gene symbol
+KAI2658537.1	Hemoglobin subunit alpha [Labeo rohita]	no gene symbol
+KAI5932634.1	Hemoglobin subunit alpha [Manis javanica]	unknown gene symbol 'HBA1_0'
+KAI5932633.1	Hemoglobin subunit alpha [Manis javanica]	unknown gene symbol 'HBA1_1'
+KAI5228811.1	Hemoglobin Subunit Alpha [Manis pentadactyla]	unknown gene symbol 'Hba1_1'
+KAI5228810.1	Hemoglobin Subunit Alpha [Manis pentadactyla]	unknown gene symbol 'Hba1_0'
+KAI5091576.1	hemoglobin subunit alpha [Silurus meridionalis]	no gene symbol
+KAH0520640.1	Hemoglobin subunit alpha [Microtus ochrogaster]	no gene symbol
+KAH0520614.1	Hemoglobin subunit alpha [Microtus ochrogaster]	no gene symbol
+KAG8508946.1	Hemoglobin subunit alpha [Galemys pyrenaicus]	no gene symbol
+KAG8508945.1	Hemoglobin subunit alpha [Galemys pyrenaicus]	no gene symbol
+KAG8009030.1	Hemoglobin subunit alpha [Nibea albiflora]	unknown gene symbol 'HBA.2'
+KAG3259336.1	hemoglobin subunit alpha [Ictidomys tridecemlineatus]	no gene symbol
+KAG1968892.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1968891.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1968889.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1968887.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1968885.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1968883.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1968879.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1929245.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1929239.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAG1929238.1	hemoglobin subunit alpha [Pimephales promelas]	no gene symbol
+KAF7480744.1	hemoglobin subunit alpha [Marmota monax]	no gene symbol
+KAB1252026.1	Hemoglobin subunit alpha [Camelus dromedarius]	no gene symbol
+KAB1251886.1	Hemoglobin subunit alpha [Camelus dromedarius]	no gene symbol
+KAA0705404.1	Hemoglobin subunit alpha [Triplophysa tibetana]	no gene symbol
+KAA0701543.1	Hemoglobin subunit alpha [Triplophysa tibetana]	no gene symbol
+TWW81524.1	Hemoglobin subunit alpha [Takifugu flavidus]	no gene symbol
+TSK34724.1	Hemoglobin subunit alpha [Bagarius yarrelli]	no gene symbol
+ROL51712.1	Hemoglobin subunit alpha [Anabarilius grahami]	no gene symbol
+ROL51182.1	Hemoglobin subunit alpha [Anabarilius grahami]	no gene symbol
+EGW04355.1	Hemoglobin subunit alpha [Cricetulus griseus]	no gene symbol
+JAQ40509.1	Hemoglobin subunit alpha [Fundulus heteroclitus]	no gene symbol
+EPQ10258.1	Hemoglobin subunit alpha [Myotis brandtii]	no gene symbol
+ELV14359.1	Hemoglobin subunit alpha [Tupaia chinensis]	no gene symbol
+EHB14143.1	Hemoglobin subunit alpha [Heterocephalus glaber]	no gene symbol
+EHB14142.1	Hemoglobin subunit alpha [Heterocephalus glaber]	no gene symbol
+JAG46662.1	Hemoglobin subunit alpha [Crotalus horridus]	no gene symbol
+JAG44492.1	Hemoglobin subunit alpha [Crotalus horridus]	no gene symbol
+KFW67567.1	Hemoglobin subunit alpha [Pygoscelis adeliae]	no gene symbol
+KFQ93185.1	Hemoglobin subunit alpha [Nipponia nippon]	no gene symbol
+KFO34792.1	Hemoglobin subunit alpha [Fukomys damarensis]	no gene symbol
+KFM01003.1	Hemoglobin subunit alpha [Aptenodytes forsteri]	no gene symbol
+JAA96879.1	Hemoglobin subunit alpha [Crotalus horridus]	no gene symbol
+AFM89055.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89053.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89016.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89014.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89012.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88822.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88821.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88820.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88664.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88662.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88660.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88480.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88478.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88477.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90943.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90907.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90885.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90660.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90636.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90594.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90579.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90576.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90465.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90322.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90313.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90298.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90295.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90246.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90205.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90190.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90160.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90146.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90126.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90083.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM90066.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89984.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89925.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89894.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89792.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89708.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89645.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89631.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89541.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89534.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89520.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89519.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89513.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89510.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89507.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89501.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89500.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89499.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89497.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89490.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89486.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89481.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89479.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89477.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89476.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89475.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89473.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89470.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89467.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89461.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89460.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89457.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89448.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89447.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89443.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89433.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89431.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89417.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89407.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89403.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89395.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89391.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89385.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89382.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89381.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89377.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89376.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89370.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89369.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89362.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89352.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89344.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89338.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89335.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89333.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89330.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89329.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89328.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89326.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89323.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89319.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89315.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89310.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89308.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89305.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89304.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89303.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89297.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89295.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89293.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89292.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89291.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89289.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89281.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89271.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89269.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89268.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89267.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89266.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89265.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89264.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89263.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89261.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89259.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89258.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89255.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89250.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89249.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89245.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89243.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89240.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89237.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89232.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89231.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89230.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89219.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89218.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89208.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89207.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89202.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89201.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89199.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89198.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89197.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89192.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89190.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89186.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89181.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89180.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89172.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89171.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89168.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89167.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89163.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89162.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89161.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89160.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89159.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89158.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89155.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89154.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89152.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89150.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89146.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89145.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89141.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89140.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89139.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89138.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89135.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89132.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89131.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89130.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89129.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89127.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89126.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89124.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89119.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89113.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89111.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89109.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89106.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89104.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89103.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89097.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89096.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89095.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89094.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89092.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89091.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89089.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89087.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89086.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89085.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89084.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89083.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89081.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89080.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89078.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89076.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89075.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89074.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89073.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89072.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89070.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89069.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89066.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89065.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89060.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89058.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89050.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89043.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89039.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89038.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89035.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89033.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89031.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89030.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89028.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89027.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89026.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89024.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89020.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89011.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89009.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89008.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89005.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89004.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM89000.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88999.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88998.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88997.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88996.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88995.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88991.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88985.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88984.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88983.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88982.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88979.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88973.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88970.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88967.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88965.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88959.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88958.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88954.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88952.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88950.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88949.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88948.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88945.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88943.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88938.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88937.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88936.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88934.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88933.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88930.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88927.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88926.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88924.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88922.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88921.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88916.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88913.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88908.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88907.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88906.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88905.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88902.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88898.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88897.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88896.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88889.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88888.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88885.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88884.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88881.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88880.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88879.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88878.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88876.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88875.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88874.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88873.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88870.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88867.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88861.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88859.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88858.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88856.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88853.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88852.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88847.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88846.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88845.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88840.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88839.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88837.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88834.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88830.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88829.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88818.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88815.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88814.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88808.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88807.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88805.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88804.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88803.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88800.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88799.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88797.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88793.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88792.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88791.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88790.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88787.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88781.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88780.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88777.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88775.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88773.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88767.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88765.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88764.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88761.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88760.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88759.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88756.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88755.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88754.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88746.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88740.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88738.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88737.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88736.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88735.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88734.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88732.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88731.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88730.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88725.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88722.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88721.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88719.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88718.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88714.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88712.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88711.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88702.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88699.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88696.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88695.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88690.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88687.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88686.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88680.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88679.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88676.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88675.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88672.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88671.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88659.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88653.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88652.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88651.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88648.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88646.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88643.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88636.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88634.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88632.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88629.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88626.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88616.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88615.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88612.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88610.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88603.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88602.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88597.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88590.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88588.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88580.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88579.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88576.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88573.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88572.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88563.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88562.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88560.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88558.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88557.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88555.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88554.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88552.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88548.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88547.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88545.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88543.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88542.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88539.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88537.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88534.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88531.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88529.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88527.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88526.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88523.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88520.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88515.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88514.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88505.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88503.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88502.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88501.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88499.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88487.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88485.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88484.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88483.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88481.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88474.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88473.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88472.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88471.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88466.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88465.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88462.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88461.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88460.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88453.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88452.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88451.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88450.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88447.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88446.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88445.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88444.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88440.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88437.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88433.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88428.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88426.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88425.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88424.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88422.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88421.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88419.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88417.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88414.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88410.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88409.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88406.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88405.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88402.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88401.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88399.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88395.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88394.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88393.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88392.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88389.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88387.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88385.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88384.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88381.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88369.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88363.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88357.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88356.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88355.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88354.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88346.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88338.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88333.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88330.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88328.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88327.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88325.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88321.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88318.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88316.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88314.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88313.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88311.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88309.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88307.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88306.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88303.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88298.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88295.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88294.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88286.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88284.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88283.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88282.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88280.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88277.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88276.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88273.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88272.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88271.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88267.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88266.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88264.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88262.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88261.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88259.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88258.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88257.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88256.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88254.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88253.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88244.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88243.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88241.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88238.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88237.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88234.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88230.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88227.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88224.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88221.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88217.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88211.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88208.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88203.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88202.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88201.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88196.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88194.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88193.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88192.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88188.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88184.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88183.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88182.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88180.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88179.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88178.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88176.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88175.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88172.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88171.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88165.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88160.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88159.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88153.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88152.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88149.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88148.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88146.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88145.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88140.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88133.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88131.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88130.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88129.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88126.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88124.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88122.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88121.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88119.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88117.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88116.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88115.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88114.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88112.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88111.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88110.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88104.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88101.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88099.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88097.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88096.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88089.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88086.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88082.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88077.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88076.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88072.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88069.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88066.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88065.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88063.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88059.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88058.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88047.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88040.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88033.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88031.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88030.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88029.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88025.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88023.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88022.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88020.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88011.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88010.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88007.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88006.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88005.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88002.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM88000.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87997.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87996.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87995.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87994.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87993.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87990.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87986.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87983.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87981.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87980.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87978.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87976.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87975.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87963.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87961.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87960.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87958.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87957.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87955.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87954.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87953.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87952.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87951.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87949.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87947.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87946.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87945.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87944.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87943.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87936.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87933.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87932.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87930.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87929.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87925.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87922.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87920.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87918.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87914.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87913.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87905.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87904.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87899.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87898.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87897.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87894.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87892.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87891.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87886.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87878.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87876.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87871.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87864.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87862.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87859.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87855.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87853.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87852.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87851.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87849.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87843.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87842.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87840.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87838.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87835.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87834.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87831.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87829.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87822.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87820.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87819.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87818.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87816.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87815.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87814.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87813.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87811.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87807.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87800.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87799.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87797.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87796.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87792.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87790.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87787.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87786.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87779.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87778.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87777.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87774.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87773.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87768.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87766.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87764.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87763.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87762.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87761.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87757.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87756.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87752.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87750.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87749.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87744.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87741.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87740.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87738.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87736.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87735.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87733.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87731.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87730.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87569.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87560.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87532.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87526.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87510.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87484.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87459.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87397.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87369.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87351.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87325.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87323.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87318.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87317.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87298.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87290.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87255.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87252.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87190.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87106.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87100.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87048.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM87025.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86861.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86837.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86770.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86714.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86704.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86677.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86498.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86454.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86382.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86371.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86233.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86217.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86209.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86127.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86092.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86065.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86057.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86053.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM86005.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85892.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85835.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85777.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85770.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85765.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85764.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85758.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85747.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85746.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85743.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85723.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85711.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85709.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85708.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85707.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85704.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85699.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85692.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85691.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85685.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85684.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85682.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85680.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85664.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85660.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85658.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85647.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85638.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85636.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85635.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85633.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85624.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85618.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85609.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85592.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85576.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85573.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85570.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85565.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85562.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85560.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85559.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85552.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85545.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85537.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85529.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85524.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85520.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85515.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85510.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85508.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85505.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85501.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85500.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85492.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85491.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85476.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85468.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFM85459.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol
+AFK11062.1	Hemoglobin subunit alpha [Callorhinchus milii]	no gene symbol

@@ -1,0 +1,108 @@
+
+P A U P *
+Version 4.0a (build 169) for 32-bit Microsoft Windows (built on Feb 10 2021 at 22:12:44)
+Sun Dec 13 17:33:29 2026
+
+
+paup> set criterion=parsimony;
+hsearch addseq=random nreps=100 swap=tbr;
+savetrees file=tree_MP.nex brlens=yes;
+
+Heuristic search settings:
+  Optimality criterion = parsimony
+    Character-status summary:
+      Of 163 total characters:
+        All characters are of type 'unord'
+        All characters have equal weight
+        37 characters are constant (proportion = 0.226994)
+        18 variable characters are parsimony-uninformative
+        Number of parsimony-informative characters = 108
+    Gaps are treated as "missing"
+  Starting tree(s) obtained via stepwise addition
+    Addition sequence: random
+    Number of replicates = 100
+    Starting seed = generated automatically
+    Number of trees held at each step = 1
+  Branch-swapping algorithm: tree-bisection-reconnection (TBR) with reconnection limit = 8
+    Steepest descent option not in effect
+  Initial 'Maxtrees' setting = 100
+  Branches collapsed (creating polytomies) if maximum branch length is zero
+  'MulTrees' option in effect
+  No topological constraints in effect
+  Trees are unrooted
+
+Maxtrees reset to 120
+
+Maxtrees reset to 100
+    'Maxtrees' limit (100) hit while swapping on tree #6 (score=1273)
+
+Heuristic search aborted during replicate #2
+  Total number of rearrangements tried = 392825409
+  Score of best tree(s) found = 1268
+  Number of trees retained = 11152
+  Time used = 00:04:30 (CPU time = 00:03:44.8)
+
+Tree-island profile:
+                     First      Last                        First    Times
+Island      Size      tree      tree           Score    replicate      hit
+--------------------------------------------------------------------------
+     1     11152         1     11152            1268            2       1
+     2       567         -         -            1269            1       1
+
+paup> set criterion=parsimony;
+hsearch addseq=random nreps=100 swap=tbr;
+savetrees file=tree_MP.nex brlens=yes;
+
+Heuristic search settings:
+  Optimality criterion = parsimony
+    Character-status summary:
+      Of 163 total characters:
+        All characters are of type 'unord'
+        All characters have equal weight
+        37 characters are constant (proportion = 0.226994)
+        18 variable characters are parsimony-uninformative
+        Number of parsimony-informative characters = 108
+    Gaps are treated as "missing"
+  Starting tree(s) obtained via stepwise addition
+    Addition sequence: random
+    Number of replicates = 100
+    Starting seed = generated automatically
+    Number of trees held at each step = 1
+  Branch-swapping algorithm: tree-bisection-reconnection (TBR) with reconnection limit = 8
+    Steepest descent option not in effect
+  Initial 'Maxtrees' setting = 11800 (will be auto-increased by 100)
+  Branches collapsed (creating polytomies) if maximum branch length is zero
+  'MulTrees' option in effect
+  No topological constraints in effect
+  Trees are unrooted
+
+Heuristic search aborted during replicate #26 (while swapping on tree #66388)
+  Total number of rearrangements tried = 1.0062e+010
+  Score of best tree(s) found = 1265
+  Number of trees retained = 51767
+  Time used = 01:07:35 (CPU time = 01:05:31.2)
+
+Tree-island profile:
+                     First      Last                        First    Times
+Island      Size      tree      tree           Score    replicate      hit
+--------------------------------------------------------------------------
+     1       729     41751     42479            1265            6       2
+     2      9288     42480     51767            1265           11       1
+     3     18550     23201     41750            1265            2       4
+     4     23200         1     23200            1265            1       3
+     5       108         -         -            1266           17       1
+     6      1349         -         -            1266           22       1
+     7      1564         -         -            1266           10       1
+     8      1944         -         -            1266           19       1
+     9      2187         -         -            1266           16       1
+    10      3448         -         -            1266           25       1
+    11      4212         -         -            1266            7       1
+    12      1186         -         -            1267            4       1
+    13      1187         -         -            1267           12       2*
+    14      3130         -         -            1267           13       2*
+    15        81         -         -            1268           14       1
+    16      3204         -         -            1268           15       1
+    17      5535         -         -            1273           23       1
+
+Note(s):
+    * Multiple hits on islands of unsaved trees may in fact represent different islands
