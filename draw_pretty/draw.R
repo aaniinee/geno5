@@ -17,8 +17,8 @@ TITLE <- "DRZEWO MP"
 # TITLE <- "DRZEWO NJ"
 
 PLIK_CSV    <- "../generate_101/hemoglobin_alpha_101.csv"
-OUTGROUP    <- NULL     # numer Accession grupy zewnętrznej
-DLUGOSCI    <- TRUE     # FALSE = kladogram (bez długości gałęzi)
+OUTGROUP    <- NULL     
+DLUGOSCI    <- TRUE    
 # ======================
 
 # drzewo
@@ -30,7 +30,7 @@ tree <- if (grepl("\\.nex(us)?$", PLIK_DRZEWA, ignore.case = TRUE)) {
 if (inherits(tree, "multiPhylo")) tree <- consensus(tree, p = 0.5)
 if (!is.null(OUTGROUP)) tree <- root(tree, outgroup = OUTGROUP, resolve.root = TRUE)
 
-# taksonomia (liście drzewa to numery Accession)
+# taksonomia 
 meta <- read.csv(PLIK_CSV, check.names = FALSE)
 meta$label <- trimws(meta$Accession)
 meta <- meta[!duplicated(meta$label), ]
@@ -41,7 +41,6 @@ meta <- meta[, c("label", setdiff(names(meta), "label"))]
 brak <- setdiff(tree$tip.label, meta$label)
 if (length(brak) > 0) message("Brak w CSV: ", paste(brak, collapse = ", "))
 
-# osobny kolor dla każdej rodziny
 rodziny <- sort(unique(meta$Family))
 kolory <- setNames(
   hcl(h = (seq_along(rodziny) * 137.5) %% 360, c = 90,
