@@ -1,0 +1,127 @@
+\documentclass[10pt]{article}
+
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{polski}
+\usepackage{pdfpages}
+\usepackage[utf8]{inputenc}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amssymb}   % w preambule — dla \checkmark
+\usepackage{booktabs}  % w preambule — dla \toprule/\midrule/\bottomrule
+\usepackage{xcolor}
+
+\definecolor{code}{HTML}{1E3A8A}
+\definecolor{functioncolor}{RGB}{45,105,145}
+\newcommand{\func}[1]{\texttt{\textcolor{functioncolor}{\detokenize{#1}}}}
+
+% Margins
+\topmargin=-1in
+\evensidemargin=0in
+\oddsidemargin=0in
+\textwidth=6.5in
+\textheight=9.0in
+\headsep=0.25in
+
+\title{ Zadanie 5 - Gene Family Trees }
+\author{ Urszula Papiernik }
+\date{}
+
+\begin{document}
+\maketitle	
+
+\section*{Uruchomienie programów}
+\subsection*{Pobranie 101 sekwencji}
+Pobranie sekwencji wykonywane jest przez plik {\color{code}{download.py}}. Program pobiera sekwencje poprzez bibliotekę Entrez z Biopython.  \\
+W pierwszym kroku, pobieram Id sekwencji pasujących do zapytań (\func{search_ids}).:
+\begin{itemize}
+    \item "hemoglobin subunit alpha"[Protein Name] AND Vertebrata[Organism]
+    \item "hemoglobin subunit alpha"[Protein Name] AND Vertebrata[Organism] AND refseq[filter]
+\end{itemize}
+W ten sposób otrzymuję potencjalnych kandydatów: (todo numer).\\
+W następnym kroku, dla tych rekordów pobieram wstępne streszczenie (\func{fetch_ids}), które pomoże nam wykonać pierwsze filtrowanie: sprawdzamy czy długość jest z przedziału $(135, 150)$, oraz czy tytuł zawiera "hemoglobin subunit alpha". \\
+Dla pozostawionych sekwencji pobieramy dodatkowe informacje; nazwę genu oraz taxid, które użyjemy przy kolejnym filtrowaniu (\func{fetch_genbank}). W tym kroku będziemy odrzucać wszystkie sekwencje dla których nie udało nam się pobrać tych informacji, oraz te które mają błędną nazwę genu (\func{GENE_BAD}). Przykładowo, odrzucimy: hba2, hba-t2, hba-t3, hba-d, hba-a2, hba-a3, hbaa2, hbaa3, hbae, hbae1, hbae2, hbba, hbba1, hbba2, hbb, hbd, hbg, hbz, hbm, hbq.\\
+Dla przefiltrowanych sekwencji pobieramy taksonomię (\func{fetch_taxonomy}), oraz sprawdzamy ostatnie filtrowanie: czy pobrane sekwencje są sekwencjami aminokwasów. \\
+\\
+Dla tak przebranych sekwencji po jednym z każdego gatunku, i następnie zwracamy losowe 101.\\
+Na koniec, program generuje 4 pliki:
+\begin{itemize}
+    \item {\color{code}{hemoglobin\_alpha\_101.csv}}: plik z metadanymi wybranych sekwencji
+    \item {\color{code}{hemoglobin\_alpha\_101.fasta}}: plik FASTA z wynikowymi sekwencjami
+    \item {\color{code}{rejected.tsv}}: plik pomocniczy (odrzucone sekwencje z przyczyną odrzucenia)
+    \item {\color{code}{review.tsv}}: plik pomocniczy (geny do ręcznego sprawdzenia)
+\end{itemize}
+
+\subsection*{Uliniowienie}
+Uliniowenie wykonuje się poprzez program MAFFT, komendą\\
+
+mafft --auto --thread 4 hemoglobin\_alpha\_101.fasta $>$ alignment.fasta\\
+\\
+Wynikowy plik uliniowionych sekwencji wypisywany do pliku {\color{code}{alignment.fasta}}
+
+
+\subsection*{Tworzenie drzew}
+\subsubsection*{Drzewo NJ}
+Drzewo NJ tworzymy plikiem {\color{code}{build\_nj\_mp.py}} który korzystając z biblioteki biopython generuje drzewa NJ i zapisuje je w pliku o rozszerzeniu .nwk
+\subsubsection*{Drzewo MP}
+\subsubsection*{Drzewo ML}
+Drzewo ML, które generowane jest przez IQ-TREE komendą\\
+
+iqtree2 -s alignment.fasta -m MFP -B 1000 -T 4 --prefix tree\_ML\\
+\\
+zapisujemy do pliku o rozszerzeniu .treefile.\\
+
+\section*{Obrazki drzew}
+obrazki zostały wygenerowane przez biblioteki toytree oraz toyplot
+\includepdf[pages=-]{drzewo_ML.pdf}
+
+\includepdf[pages=-]{drzewo_MP.pdf}
+
+\includepdf[pages=-]{drzewo_NJ.pdf}
+
+% todo rysunek
+
+
+% todo rysunek
+
+
+\section*{Porównanie Drzew}
+
+W porównaniu, sprawdziłam czy te same rodziny gatunków generują w drzewach klastry. W poniższej tabeli umieściłam rodziny które wśród 101 sekwencji mają co najmniej 2 elementy
+\begin{table}[htbp]
+\centering
+\caption{Porównanie drzew ML / NJ / MP na poziomie rodzin.}
+\label{tab:taxonomy_families}
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Nazwa} & \textbf{N} & \textbf{ML} & \textbf{NJ} & \textbf{MP} \\
+\midrule
+Acipenseridae      & 2  & \checkmark & \checkmark & \checkmark\\
+Bathyergidae       & 2  & $\times$   & $\times$   & $\times$   \\
+Bovidae            & 9  & $\times$   & $\times$   & $\times$    \\
+Camelidae          & 2  & \checkmark & \checkmark & \checkmark \\
+Cercopithecidae    & 8  & $\times$   & $\times$   & $\times$   \\
+Dugongidae         & 2  & \checkmark & \checkmark & \checkmark  \\
+Equidae            & 2  & \checkmark & \checkmark & \checkmark\\
+Felidae            & 5  & \checkmark & \checkmark & \checkmark  \\
+Hipposideridae     & 2  & $\times$   & $\times$   & $\times$   \\
+Hominidae          & 4  & \checkmark & \checkmark & \checkmark  \\
+Leuciscidae        & 2  & $\times$   & $\times$   & $\times$   \\
+Mustelidae         & 2  & $\times$   & \checkmark & \checkmark \\
+Phyllostomidae     & 2  & \checkmark & \checkmark & \checkmark  \\
+Rhinolophidae      & 2  & $\times$   & $\times$   & $\times$   \\
+Salmonidae         & 2  & \checkmark & \checkmark & \checkmark \\
+Sciuridae          & 3  & \checkmark & \checkmark & \checkmark \\
+Vespertilionidae   & 3  & \checkmark & \checkmark & \checkmark  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section*{Użycie AI}
+AI użyte zostało w pomocy w użyciu API biblioteki biopython, generowarowaniu kodu, oraz znalezienia narzędzi do uliniowienia oraz stworzenia rysunków drzew.
+
+\end{document}

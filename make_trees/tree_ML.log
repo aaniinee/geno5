@@ -4,362 +4,378 @@ Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
 
 Host:    DESKTOP-EHRMPQJ (AVX512, FMA3, 15 GB RAM)
 Command: iqtree2 -s alignment.fasta -m MFP -B 1000 -T 4 --prefix tree_ML
-Seed:    689380 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Fri Nov 27 15:58:37 2026
+Seed:    432751 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Nov 27 22:30:10 2026
 Kernel:  AVX+FMA - 4 threads (8 CPU cores detected)
 
 Reading alignment file alignment.fasta ... Fasta format detected
 Alignment most likely contains protein sequences
-Alignment has 101 sequences with 161 columns, 150 distinct patterns
-106 parsimony-informative, 18 singleton sites, 37 constant sites
-                              Gap/Ambiguity  Composition  p-value
-   1  Manis_pentadactyla             11.80%    passed     99.91%
-   2  Tupaia_tana                    11.80%    passed     97.40%
-   3  Dasyurus_maculatus             11.80%    passed     99.99%
-   4  Huso_huso                      11.18%    passed     43.14%
-   5  Xenopus_tropicalis             11.80%    passed     76.95%
-   6  Orycteropus_afer               11.80%    passed     99.37%
-   7  Antrozous_pallidus             11.80%    passed     99.55%
-   8  Elephas_maximus                11.80%    passed     94.89%
-   9  Eudromia_elegans               11.80%    passed     59.53%
-  10  Bagarius_yarrelli              11.18%    passed     63.41%
-  11  Ochotona_curzoniae             11.80%    passed     99.76%
-  12  Heterohyrax_brucei             11.18%    passed     99.80%
-  13  Triplophysa_tibetana           11.18%    passed     48.00%
-  14  Sarda_sarda                    10.56%    passed     16.05%
-  15  Crotalus_horridus              11.80%    passed     81.01%
-  16  Budorcas_taxicolor             11.80%    passed     99.90%
-  17  Electrophorus_electricus       11.18%    passed     50.06%
-  18  Fundulus_heteroclitus           8.07%    failed      0.00%
-  19  Monodelphis_domestica          11.80%    passed     99.98%
-  20  Astyanax_mexicanus             11.18%    passed     18.80%
-  21  Coilia_mystus                  11.18%    passed     13.52%
-  22  Salmo_salar                    11.18%    passed     42.46%
-  23  Equus_asinus                   11.80%    passed     99.78%
-  24  Tenrec_ecaudatus               11.80%    passed     99.45%
-  25  Callospermophilus_lateralis    11.80%    passed    100.00%
-  26  Pseudosoriculus_fumidus        11.80%    passed    100.00%
-  27  Hydrodamalis_gigas             11.80%    passed     98.85%
-  28  Nipponia_nippon                11.80%    passed     88.85%
-  29  Prionailurus_viverrinus        11.80%    passed     61.28%
-  30  Pygoscelis_adeliae             11.80%    passed     95.67%
-  31  Allenopithecus_nigroviridis    11.80%    passed     99.91%
-  32  Dissostichus_eleginoides       11.18%    passed      7.74%
-  33  Sarcophilus_harrisii           11.80%    passed     99.97%
-  34  Acipenser_oxyrinchus           11.18%    passed     53.66%
-  35  Rhynchonycteris_naso           11.80%    passed     99.77%
-  36  Ictalurus_punctatus            11.18%    passed     60.83%
-  37  Pimephales_promelas            12.42%    failed      0.33%
-  38  Addax_nasomaculatus            11.80%    passed     99.83%
-  39  Oncorhynchus_mykiss            11.18%    passed     24.66%
-  40  Amblysomus_hottentotus         11.80%    passed     96.11%
-  41  Spermophilus_citellus          11.80%    passed    100.00%
-  42  Neurotrichus_gibbsii           11.80%    passed     99.96%
-  43  Dugong_dugon                   11.80%    passed     99.61%
-  44  Threskiornis_aethiopicus       11.80%    passed     85.16%
-  45  Neogale_vison                  11.80%    passed    100.00%
-  46  Spheniscus_humboldti           11.80%    passed     88.88%
-  47  Miopithecus_talapoin           11.80%    passed     99.97%
-  48  Doryrhina_cyclops              11.80%    passed    100.00%
-  49  Danio_rerio                    11.18%    passed     21.70%
-  50  Camelus_bactrianus             11.80%    passed     99.99%
-  51  Cricetulus_griseus             11.80%    passed    100.00%
-  52  Scapanus_orarius               11.80%    passed     99.98%
-  53  Trichechus_inunguis            11.80%    passed     61.14%
-  54  Mustela_putorius               11.80%    passed    100.00%
-  55  Aptenodytes_forsteri           11.80%    passed     66.61%
-  56  Aotus_nancymaae                11.80%    passed     99.79%
-  57  Aselliscus_stoliczkanus        11.80%    passed    100.00%
-  58  Labeo_catla                    11.18%    passed     65.94%
-  59  Connochaetes_gnou              11.80%    passed     99.67%
-  60  Heterocephalus_glaber          11.80%    passed     99.98%
-  61  Uropsilus_gracilis             11.80%    passed     99.73%
-  62  Panthera_tigris                11.80%    passed     94.82%
-  63  Callithrix_geoffroyi           11.80%    passed     99.92%
-  64  Corynorhinus_townsendii        11.80%    passed     99.86%
-  65  Cyprinella_venusta             11.18%    passed     11.45%
-  66  Capra_nubiana                  11.80%    passed     99.95%
-  67  Myodes_glareolus               11.80%    passed    100.00%
-  68  Galemys_pyrenaicus             11.80%    passed     99.89%
-  69  Nyctereutes_procyonoides       11.80%    passed     97.66%
-  70  Pan_troglodytes                11.80%    passed     99.95%
-  71  Sturnira_hondurensis           11.80%    passed     99.85%
-  72  Anabarilius_grahami            11.18%    passed     58.76%
-  73  Oryx_leucoryx                  11.80%    passed     99.94%
-  74  Ctenodactylus_gundi            11.80%    passed     99.98%
-  75  Felis_catus                    11.80%    passed     92.54%
-  76  Daubentonia_madagascariensis   11.80%    passed     99.29%
-  77  Rhinolophus_affinis            11.80%    passed    100.00%
-  78  Sus_scrofa                     11.80%    passed     98.94%
-  79  Mus_musculus                   11.80%    passed    100.00%
-  80  Neofelis_nebulosa              11.80%    passed     94.27%
-  81  Lophocebus_albigena            11.80%    passed     99.87%
-  82  Molossus_alvarezi              11.80%    passed     99.70%
-  83  Ovis_canadensis                11.80%    passed     99.95%
-  84  Microtus_ochrogaster           11.80%    passed    100.00%
-  85  Ursus_maritimus                11.80%    passed     99.87%
-  86  Cercopithecus_wolfi            11.80%    passed     99.99%
-  87  Glossophaga_mutica             11.80%    passed    100.00%
-  88  Aethalodelphis_obliquidens     11.80%    passed     99.99%
-  89  Megascapheus_bottae            11.80%    passed     98.78%
-  90  Martes_martes                  11.80%    passed     99.95%
-  91  Colobus_guereza                11.80%    passed     99.93%
-  92  Hipposideros_larvatus          11.80%    passed    100.00%
-  93  Globicephala_melas             11.80%    passed    100.00%
-  94  Lemmus_lemmus                  10.56%    passed     99.99%
-  95  Lycaon_pictus                  11.80%    passed     99.33%
-  96  Hylobates_lar                  11.80%    passed     99.94%
-  97  Artibeus_intermedius           11.80%    passed     99.76%
-  98  Monodon_monoceros              11.80%    passed    100.00%
-  99  Jaculus_jaculus                11.80%    passed     99.89%
- 100  Zalophus_californianus         11.80%    passed     99.47%
- 101  Rhinopithecus_roxellana        11.80%    passed     99.99%
-****  TOTAL                          11.65%  2 sequences failed composition chi2 test (p-value<5%; df=19)
+Alignment has 101 sequences with 163 columns, 151 distinct patterns
+108 parsimony-informative, 18 singleton sites, 37 constant sites
+                Gap/Ambiguity  Composition  p-value
+   1  BAN62838.1       12.88%    passed      8.62%
+   2  XP_075384389.1   12.88%    passed     99.40%
+   3  XP_052508121.1   12.88%    passed     99.92%
+   4  KAK6476109.1     12.27%    passed     30.20%
+   5  QLJ83448.1       12.88%    passed     99.68%
+   6  KFW67567.1       12.88%    passed     94.18%
+   7  XP_007093709.2   12.88%    passed     95.30%
+   8  KAG1968879.1     12.27%    passed     98.92%
+   9  EPQ10258.1       12.88%    passed    100.00%
+  10  KAM8798483.1     12.88%    passed     54.03%
+  11  QLJ83452.1       12.88%    passed     99.96%
+  12  XP_047693346.1   12.88%    passed     64.36%
+  13  AYO89354.1       12.88%    passed     99.85%
+  14  XP_058566753.1   12.88%    passed     94.73%
+  15  QLJ83450.1       12.88%    passed     99.94%
+  16  KAK1164881.1     12.27%    passed     39.33%
+  17  NP_001036091.1   12.88%    passed     99.97%
+  18  AHH38533.1       12.27%    passed     16.25%
+  19  KAN3862110.1     12.88%    passed     17.39%
+  20  AYO89348.1       12.88%    passed     99.95%
+  21  XP_027796172.1   12.88%    passed     99.99%
+  22  NP_988860.1      12.88%    passed     72.92%
+  23  ROL51182.1       12.27%    passed     50.09%
+  24  KAN7637922.1     12.88%    passed     99.81%
+  25  XP_026973856.1   12.88%    passed     99.99%
+  26  KAA0705404.1     12.27%    passed     40.85%
+  27  XP_010618933.1   12.88%    passed     99.98%
+  28  XP_007955633.1   12.88%    passed     99.41%
+  29  CAR4096299.1     11.66%    passed     12.87%
+  30  JAQ40509.1        9.20%    failed      0.00%
+  31  QLJ83454.1       12.88%    passed     99.96%
+  32  ELV14359.1       12.88%    passed     98.11%
+  33  KAM5198215.1     12.88%    passed    100.00%
+  34  KAN7175011.1     12.88%    passed     99.98%
+  35  AYO89349.1       12.88%    passed     99.97%
+  36  KAK1881342.1     12.27%    failed      4.74%
+  37  GAB5583289.1     12.88%    passed     64.36%
+  38  KAM4819934.1     12.88%    passed     98.73%
+  39  KAN3997615.1     12.27%    passed     12.75%
+  40  KAM8779236.1     12.88%    passed     99.85%
+  41  XP_081155640.1   12.88%    passed    100.00%
+  42  KAN7009392.1     12.27%    passed      8.19%
+  43  KAO1757965.1     12.27%    passed     40.94%
+  44  KAM9584364.1     12.88%    passed     61.56%
+  45  NP_001118023.1   12.27%    passed     19.42%
+  46  XP_004652166.1   12.88%    passed     99.92%
+  47  XP_015346544.1   12.88%    passed    100.00%
+  48  KAG9280093.1     12.27%    passed     15.64%
+  49  QLJ83451.1       12.88%    passed     99.96%
+  50  KAI5228810.1     12.88%    passed     99.92%
+  51  AXE72013.1       12.88%    passed     99.99%
+  52  NP_001162287.1   12.88%    passed     99.92%
+  53  XP_003585623.1   12.88%    passed     99.78%
+  54  XP_044927985.1   12.88%    passed    100.00%
+  55  KAL2766675.1     12.88%    passed     99.50%
+  56  XP_003809438.1   12.88%    passed     99.97%
+  57  NP_001028158.1   12.88%    passed     99.97%
+  58  NP_000549.1      12.88%    passed     99.97%
+  59  XP_023102549.1   12.88%    passed     93.72%
+  60  XP_044088518.1   12.88%    passed    100.00%
+  61  KAM9056750.1     12.88%    passed    100.00%
+  62  AYO89351.1       12.88%    passed     99.98%
+  63  KAM9725167.1     12.88%    passed     98.98%
+  64  KAM5227256.1     12.88%    passed     99.99%
+  65  AYO89352.1       12.88%    passed     99.92%
+  66  AFH54893.1       12.88%    passed    100.00%
+  67  AYO89356.1       12.88%    passed     99.98%
+  68  NP_001078901.1   12.88%    passed     99.89%
+  69  NP_032244.2      12.88%    passed    100.00%
+  70  KAO2956485.1     12.88%    passed     95.69%
+  71  EHB14143.1       12.88%    failed      0.71%
+  72  KAN7445777.1     12.88%    passed     99.93%
+  73  KAM6165795.1     12.88%    passed     99.38%
+  74  XP_036890532.1   12.88%    passed     99.83%
+  75  QLJ83453.1       12.88%    passed     99.96%
+  76  QBK14980.1       12.88%    passed     99.71%
+  77  KAN1736160.1     12.88%    passed     81.01%
+  78  KAN3378960.1     12.27%    passed     45.57%
+  79  KAN3407131.1     12.88%    passed    100.00%
+  80  KAN8327253.1     12.88%    passed    100.00%
+  81  XP_008694912.1   12.88%    passed     99.86%
+  82  TSK34724.1       12.27%    passed     60.00%
+  83  XP_010949218.1   12.88%    passed     99.98%
+  84  QBK14983.1       12.88%    passed     98.69%
+  85  KAM7149458.1     12.88%    passed     99.74%
+  86  XP_010380159.1   12.88%    passed     99.99%
+  87  KAN7207823.1     12.27%    passed     99.83%
+  88  AYO89357.1       12.88%    passed     99.95%
+  89  KAM5331010.1     12.88%    passed    100.00%
+  90  KAM9097718.1     12.88%    passed     99.95%
+  91  QLJ83447.1       12.88%    passed     99.89%
+  92  KAI2658537.1     12.27%    passed     60.48%
+  93  KAB1251886.1     12.88%    passed     99.98%
+  94  KAM8951169.1     12.88%    passed     99.51%
+  95  NP_001125901.1   12.88%    passed     99.97%
+  96  KAN3586613.1     12.88%    passed    100.00%
+  97  KAO0911948.1     12.88%    passed     99.02%
+  98  XP_044603266.1   12.88%    passed     99.79%
+  99  TWW81524.1       12.27%    passed      5.92%
+ 100  XP_027469406.1   12.88%    passed     99.10%
+ 101  KAN3830381.1     12.88%    passed     99.86%
+****  TOTAL            12.73%  3 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: QLJ83454.1 is identical to QLJ83452.1 but kept for subsequent analysis
+NOTE: GAB5583289.1 is identical to XP_047693346.1 but kept for subsequent analysis
+NOTE: XP_003809438.1 is identical to NP_001036091.1 but kept for subsequent analysis
+NOTE: AYO89357.1 is identical to AYO89348.1 but kept for subsequent analysis
+NOTE: AYO89352.1 is identical to NP_001162287.1 but kept for subsequent analysis
+NOTE: KAB1251886.1 is identical to XP_010949218.1 but kept for subsequent analysis
+NOTE: 4 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: QLJ83451.1 (identical to QLJ83452.1) is ignored but added at the end
+NOTE: QLJ83453.1 (identical to QLJ83452.1) is ignored but added at the end
+NOTE: NP_000549.1 (identical to NP_001036091.1) is ignored but added at the end
+NOTE: NP_001125901.1 (identical to NP_001036091.1) is ignored but added at the end
+Alignment was printed to tree_ML.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to tree_ML.uniqueseq.phy
 
 
-Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.013 seconds
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.023 seconds
 Perform fast likelihood tree search using LG+I+G model...
 Estimate model parameters (epsilon = 5.000)
 Perform nearest neighbor interchange...
 Estimate model parameters (epsilon = 1.000)
-1. Initial log-likelihood: -7288.116
-Optimal log-likelihood: -7287.642
-Proportion of invariable sites: 0.070
-Gamma shape alpha: 0.682
-Parameters optimization took 1 rounds (0.106 sec)
-Time for fast ML tree search: 0.597 seconds
+1. Initial log-likelihood: -7046.956
+Optimal log-likelihood: -7046.935
+Proportion of invariable sites: 0.071
+Gamma shape alpha: 0.807
+Parameters optimization took 1 rounds (0.115 sec)
+Time for fast ML tree search: 0.952 seconds
 
-NOTE: ModelFinder requires 27 MB RAM!
-ModelFinder will test up to 546 protein models (sample size: 161) ...
+NOTE: ModelFinder requires 26 MB RAM!
+ModelFinder will test up to 546 protein models (sample size: 163) ...
  No. Model         -LnL         df  AIC          AICc         BIC
-  1  LG            7804.449     199 16006.897    95606.897    16620.097
-  2  LG+I          7659.187     200 15718.373    96118.373    16334.654
-  3  LG+G4         7288.302     200 14976.604    95376.604    15592.885
-  4  LG+I+G4       7287.509     201 14977.017    96181.017    15596.380
-  5  LG+R2         7400.753     201 15203.507    96407.507    15822.869
-  6  LG+R3         7306.732     203 15019.464    97843.464    15644.989
-  7  LG+R4         7282.123     205 14974.246    99434.246    15605.934
-  8  LG+R5         7278.850     207 14971.700    101083.700   15609.551
- 16  LG+F+G4       7318.107     219 15074.214    111434.214   15749.041
- 17  LG+F+I+G4     7316.382     220 15072.764    112312.764   15750.673
- 29  WAG+G4        7322.725     200 15045.450    95445.450    15661.731
- 30  WAG+I+G4      7320.195     201 15042.391    96246.391    15661.753
- 42  WAG+F+G4      7379.785     219 15197.571    111557.571   15872.398
- 43  WAG+F+I+G4    7376.535     220 15193.070    112433.070   15870.979
- 55  JTT+G4        7306.860     200 15013.720    95413.720    15630.001
- 56  JTT+I+G4      7304.415     201 15010.829    96214.829    15630.192
- 68  JTT+F+G4      7354.105     219 15146.210    111506.210   15821.037
- 69  JTT+F+I+G4    7349.737     220 15139.474    112379.474   15817.383
- 81  JTTDCMut+G4   7306.355     200 15012.709    95412.709    15628.990
- 82  JTTDCMut+I+G4 7303.899     201 15009.797    96213.797    15629.160
- 94  JTTDCMut+F+G4 7355.323     219 15148.647    111508.647   15823.474
- 95  JTTDCMut+F+I+G4 7351.015     220 15142.030    112382.030   15819.939
-107  DCMut+G4      7273.524     200 14947.047    95347.047    15563.328
-108  DCMut+I+G4    7267.356     201 14936.713    96140.713    15556.075
-120  DCMut+F+G4    7337.182     219 15112.364    111472.364   15787.191
-121  DCMut+F+I+G4  7330.680     220 15101.360    112341.360   15779.269
-133  VT+G4         7368.924     200 15137.849    95537.849    15754.130
-134  VT+I+G4       7366.525     201 15135.051    96339.051    15754.413
-146  VT+F+G4       7421.132     219 15280.264    111640.264   15955.092
-147  VT+F+I+G4     7417.756     220 15275.513    112515.513   15953.422
-159  PMB+G4        7468.445     200 15336.891    95736.891    15953.172
-160  PMB+I+G4      7466.066     201 15334.133    96538.133    15953.495
-172  PMB+F+G4      7513.559     219 15465.117    111825.117   16139.945
-173  PMB+F+I+G4    7510.946     220 15461.893    112701.893   16139.802
-185  Blosum62+G4   7461.338     200 15322.676    95722.676    15938.957
-186  Blosum62+I+G4 7459.592     201 15321.184    96525.184    15940.546
-198  Blosum62+F+G4 7512.476     219 15462.951    111822.951   16137.779
-199  Blosum62+F+I+G4 7510.350     220 15460.701    112700.701   16138.609
-211  Dayhoff+G4    7272.976     200 14945.952    95345.952    15562.233
-212  Dayhoff+I+G4  7266.770     201 14935.541    96139.541    15554.903
-224  Dayhoff+F+G4  7336.449     219 15110.898    111470.898   15785.726
-225  Dayhoff+F+I+G4 7329.944     220 15099.888    112339.888   15777.797
-237  mtREV+G4      7650.800     200 15701.601    96101.601    16317.882
-238  mtREV+I+G4    7651.482     201 15704.964    96908.964    16324.327
-250  mtREV+F+G4    7468.598     219 15375.197    111735.197   16050.024
-251  mtREV+F+I+G4  7469.091     220 15378.182    112618.182   16056.091
-263  mtART+G4      7682.521     200 15765.042    96165.042    16381.323
-264  mtART+I+G4    7678.203     201 15758.407    96962.407    16377.769
-276  mtART+F+G4    7457.661     219 15353.321    111713.321   16028.149
-277  mtART+F+I+G4  7448.389     220 15336.777    112576.777   16014.686
-289  mtZOA+G4      7482.833     200 15365.666    95765.666    15981.947
-290  mtZOA+I+G4    7480.275     201 15362.551    96566.551    15981.913
-302  mtZOA+F+G4    7351.190     219 15140.380    111500.380   15815.208
-303  mtZOA+F+I+G4  7351.148     220 15142.296    112382.296   15820.204
-315  mtMet+G4      7638.328     200 15676.657    96076.657    16292.937
-316  mtMet+I+G4    7634.572     201 15671.143    96875.143    16290.506
-328  mtMet+F+G4    7419.095     219 15276.190    111636.190   15951.017
-329  mtMet+F+I+G4  7418.796     220 15277.591    112517.591   15955.500
-341  mtVer+G4      7693.746     200 15787.492    96187.492    16403.773
-342  mtVer+I+G4    7690.704     201 15783.409    96987.409    16402.771
-354  mtVer+F+G4    7517.781     219 15473.562    111833.562   16148.390
-355  mtVer+F+I+G4  7517.136     220 15474.273    112714.273   16152.182
-367  mtInv+G4      7669.377     200 15738.754    96138.754    16355.035
-368  mtInv+I+G4    7664.835     201 15731.670    96935.670    16351.032
-380  mtInv+F+G4    7368.052     219 15174.103    111534.103   15848.931
-381  mtInv+F+I+G4  7369.201     220 15178.402    112418.402   15856.311
-393  mtMAM+G4      7849.676     200 16099.352    96499.352    16715.632
-394  mtMAM+I+G4    7845.357     201 16092.713    97296.713    16712.075
-406  mtMAM+F+G4    7636.128     219 15710.257    112070.257   16385.084
-407  mtMAM+F+I+G4  7628.981     220 15697.962    112937.962   16375.871
-419  HIVb+G4       7570.810     200 15541.620    95941.620    16157.901
-420  HIVb+I+G4     7568.502     201 15539.004    96743.004    16158.366
-432  HIVb+F+G4     7515.209     219 15468.418    111828.418   16143.245
-433  HIVb+F+I+G4   7509.965     220 15459.929    112699.929   16137.838
-445  HIVw+G4       7952.302     200 16304.604    96704.604    16920.885
-446  HIVw+I+G4     7950.009     201 16302.018    97506.018    16921.380
-458  HIVw+F+G4     7867.177     219 16172.354    112532.354   16847.181
-459  HIVw+F+I+G4   7861.802     220 16163.603    113403.603   16841.512
-471  FLU+G4        7540.556     200 15481.112    95881.112    16097.393
-472  FLU+I+G4      7537.852     201 15477.705    96681.705    16097.067
-484  FLU+F+G4      7501.451     219 15440.902    111800.902   16115.730
-485  FLU+F+I+G4    7499.495     220 15438.990    112678.990   16116.899
-497  rtREV+G4      7403.194     200 15206.387    95606.387    15822.668
-498  rtREV+I+G4    7402.826     201 15207.652    96411.652    15827.014
-510  rtREV+F+G4    7391.042     219 15220.083    111580.083   15894.911
-511  rtREV+F+I+G4  7389.747     220 15219.494    112459.494   15897.402
-523  cpREV+G4      7423.433     200 15246.866    95646.866    15863.147
-524  cpREV+I+G4    7421.092     201 15244.185    96448.185    15863.547
-536  cpREV+F+G4    7422.346     219 15282.691    111642.691   15957.519
-537  cpREV+F+I+G4  7418.384     220 15276.767    112516.767   15954.676
-Akaike Information Criterion:           Dayhoff+I+G4
-Corrected Akaike Information Criterion: Dayhoff+G4
-Bayesian Information Criterion:         Dayhoff+I+G4
-Best-fit model: Dayhoff+I+G4 chosen according to BIC
+  1  LG            7533.929     191 15449.859    88793.859    16040.765
+  2  LG+I          7416.497     192 15216.993    89328.993    15810.993
+  3  LG+G4         7047.789     192 14479.578    88591.578    15073.578
+  4  LG+I+G4       7046.950     193 14479.901    89363.901    15076.995
+  5  LG+R2         7144.850     193 14675.701    89559.701    15272.794
+  6  LG+R3         7057.741     195 14505.483    90945.483    15108.764
+  7  LG+R4         7042.950     197 14479.899    92491.899    15089.368
+  8  LG+R5         7038.227     199 14474.454    94074.454    15090.110
+ 16  LG+F+G4       7095.452     211 14612.904    104076.904   15265.686
+ 17  LG+F+I+G4     7092.706     212 14609.413    104921.413   15265.288
+ 29  WAG+G4        7092.807     192 14569.613    88681.613    15163.613
+ 30  WAG+I+G4      7089.975     193 14565.951    89449.951    15163.045
+ 42  WAG+F+G4      7169.230     211 14760.461    104224.461   15413.242
+ 43  WAG+F+I+G4    7165.608     212 14755.216    105067.216   15411.091
+ 55  JTT+G4        7075.692     192 14535.384    88647.384    15129.384
+ 56  JTT+I+G4      7072.237     193 14530.474    89414.474    15127.568
+ 68  JTT+F+G4      7141.445     211 14704.889    104168.889   15357.671
+ 69  JTT+F+I+G4    7137.365     212 14698.729    105010.729   15354.604
+ 81  JTTDCMut+G4   7075.046     192 14534.091    88646.091    15128.091
+ 82  JTTDCMut+I+G4 7071.662     193 14529.324    89413.324    15126.418
+ 94  JTTDCMut+F+G4 7142.514     211 14707.028    104171.028   15359.809
+ 95  JTTDCMut+F+I+G4 7138.370     212 14700.740    105012.740   15356.615
+107  DCMut+G4      7054.692     192 14493.384    88605.384    15087.384
+108  DCMut+I+G4    7049.159     193 14484.318    89368.318    15081.412
+120  DCMut+F+G4    7130.399     211 14682.798    104146.798   15335.579
+121  DCMut+F+I+G4  7126.658     212 14677.317    104989.317   15333.192
+133  VT+G4         7138.370     192 14660.740    88772.740    15254.740
+134  VT+I+G4       7136.055     193 14658.109    89542.109    15255.203
+146  VT+F+G4       7209.754     211 14841.507    104305.507   15494.288
+147  VT+F+I+G4     7206.519     212 14837.037    105149.037   15492.912
+159  PMB+G4        7222.122     192 14828.245    88940.245    15422.245
+160  PMB+I+G4      7219.248     193 14824.497    89708.497    15421.590
+172  PMB+F+G4      7294.010     211 15010.020    104474.020   15662.801
+173  PMB+F+I+G4    7291.215     212 15006.430    105318.430   15662.305
+185  Blosum62+G4   7218.358     192 14820.716    88932.716    15414.717
+186  Blosum62+I+G4 7216.004     193 14818.007    89702.007    15415.101
+198  Blosum62+F+G4 7293.499     211 15008.999    104472.999   15661.780
+199  Blosum62+F+I+G4 7290.725     212 15005.449    105317.449   15661.325
+211  Dayhoff+G4    7054.064     192 14492.129    88604.129    15086.129
+212  Dayhoff+I+G4  7048.516     193 14483.033    89367.033    15080.127
+224  Dayhoff+F+G4  7129.579     211 14681.157    104145.157   15333.938
+225  Dayhoff+F+I+G4 7125.855     212 14675.710    104987.710   15331.585
+237  mtREV+G4      7418.617     192 15221.235    89333.235    15815.235
+238  mtREV+I+G4    7415.877     193 15217.754    90101.754    15814.847
+250  mtREV+F+G4    7254.166     211 14930.332    104394.332   15583.113
+251  mtREV+F+I+G4  7250.960     212 14925.919    105237.919   15581.794
+263  mtART+G4      7388.095     192 15160.189    89272.189    15754.189
+264  mtART+I+G4    7386.345     193 15158.690    90042.690    15755.784
+276  mtART+F+G4    7201.871     211 14825.742    104289.742   15478.523
+277  mtART+F+I+G4  7198.878     212 14821.757    105133.757   15477.632
+289  mtZOA+G4      7208.977     192 14801.954    88913.954    15395.954
+290  mtZOA+I+G4    7207.770     193 14801.540    89685.540    15398.634
+302  mtZOA+F+G4    7114.483     211 14650.966    104114.966   15303.747
+303  mtZOA+F+I+G4  7113.262     212 14650.524    104962.524   15306.400
+315  mtMet+G4      7379.658     192 15143.316    89255.316    15737.316
+316  mtMet+I+G4    7378.240     193 15142.480    90026.480    15739.573
+328  mtMet+F+G4    7192.081     211 14806.162    104270.162   15458.943
+329  mtMet+F+I+G4  7191.007     212 14806.014    105118.014   15461.889
+341  mtVer+G4      7443.700     192 15271.399    89383.399    15865.399
+342  mtVer+I+G4    7443.430     193 15272.860    90156.860    15869.954
+354  mtVer+F+G4    7289.532     211 15001.064    104465.064   15653.845
+355  mtVer+F+I+G4  7288.219     212 15000.437    105312.437   15656.312
+367  mtInv+G4      7400.911     192 15185.821    89297.821    15779.821
+368  mtInv+I+G4    7397.894     193 15181.787    90065.787    15778.881
+380  mtInv+F+G4    7134.344     211 14690.688    104154.688   15343.470
+381  mtInv+F+I+G4  7132.664     212 14689.328    105001.328   15345.203
+393  mtMAM+G4      7609.411     192 15602.822    89714.822    16196.822
+394  mtMAM+I+G4    7607.179     193 15600.358    90484.358    16197.452
+406  mtMAM+F+G4    7419.917     211 15261.833    104725.833   15914.615
+407  mtMAM+F+I+G4  7413.452     212 15250.905    105562.905   15906.780
+419  HIVb+G4       7336.743     192 15057.485    89169.485    15651.485
+420  HIVb+I+G4     7334.141     193 15054.282    89938.282    15651.376
+432  HIVb+F+G4     7303.947     211 15029.894    104493.894   15682.675
+433  HIVb+F+I+G4   7297.430     212 15018.861    105330.861   15674.736
+445  HIVw+G4       7710.623     192 15805.246    89917.246    16399.246
+446  HIVw+I+G4     7705.736     193 15797.472    90681.472    16394.566
+458  HIVw+F+G4     7641.670     211 15705.340    105169.340   16358.122
+459  HIVw+F+I+G4   7635.221     212 15694.441    106006.441   16350.316
+471  FLU+G4        7311.569     192 15007.138    89119.138    15601.138
+472  FLU+I+G4      7310.204     193 15006.408    89890.408    15603.502
+484  FLU+F+G4      7294.243     211 15010.485    104474.485   15663.267
+485  FLU+F+I+G4    7291.645     212 15007.290    105319.290   15663.165
+497  rtREV+G4      7174.757     192 14733.514    88845.514    15327.514
+498  rtREV+I+G4    7173.107     193 14732.215    89616.215    15329.308
+510  rtREV+F+G4    7173.118     211 14768.236    104232.236   15421.017
+511  rtREV+F+I+G4  7170.950     212 14765.900    105077.900   15421.775
+523  cpREV+G4      7169.510     192 14723.021    88835.021    15317.021
+524  cpREV+I+G4    7162.382     193 14710.764    89594.764    15307.858
+536  cpREV+F+G4    7190.081     211 14802.162    104266.162   15454.943
+537  cpREV+F+I+G4  7186.165     212 14796.329    105108.329   15452.204
+Akaike Information Criterion:           LG+R5
+Corrected Akaike Information Criterion: LG+G4
+Bayesian Information Criterion:         LG+G4
+Best-fit model: LG+G4 chosen according to BIC
 
 All model information printed to tree_ML.model.gz
-CPU time for ModelFinder: 115.470 seconds (0h:1m:55s)
-Wall-clock time for ModelFinder: 28.996 seconds (0h:0m:28s)
-Generating 1000 samples for ultrafast bootstrap (seed: 689380)...
+CPU time for ModelFinder: 165.526 seconds (0h:2m:45s)
+Wall-clock time for ModelFinder: 41.588 seconds (0h:0m:41s)
+Generating 1000 samples for ultrafast bootstrap (seed: 432751)...
 
-NOTE: 11 MB RAM (0 GB) is required!
+NOTE: 10 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.100)
-Thoroughly optimizing +I+G parameters from 10 start values...
-Init pinv, alpha: 0.000, 0.994 / Estimate: 0.000, 0.658 / LogL: -7272.976
-Init pinv, alpha: 0.026, 0.994 / Estimate: 0.104, 0.991 / LogL: -7266.777
-Init pinv, alpha: 0.051, 0.994 / Estimate: 0.104, 0.990 / LogL: -7266.778
-Init pinv, alpha: 0.077, 0.994 / Estimate: 0.104, 0.991 / LogL: -7266.776
-Init pinv, alpha: 0.102, 0.994 / Estimate: 0.105, 0.992 / LogL: -7266.772
-Init pinv, alpha: 0.128, 0.994 / Estimate: 0.110, 1.002 / LogL: -7266.776
-Init pinv, alpha: 0.153, 0.994 / Estimate: 0.109, 1.000 / LogL: -7266.773
-Init pinv, alpha: 0.179, 0.994 / Estimate: 0.110, 1.002 / LogL: -7266.774
-Init pinv, alpha: 0.204, 0.994 / Estimate: 0.110, 1.003 / LogL: -7266.777
-Init pinv, alpha: 0.230, 0.994 / Estimate: 0.111, 1.004 / LogL: -7266.780
-Optimal pinv,alpha: 0.105, 0.992 / LogL: -7266.772
-
-Parameters optimization took 2.346 sec
-Computing ML distances based on estimated model parameters... 1.179 sec
+1. Initial log-likelihood: -7047.789
+Optimal log-likelihood: -7047.787
+Gamma shape alpha: 0.646
+Parameters optimization took 1 rounds (0.092 sec)
+Computing ML distances based on estimated model parameters... 1.976 sec
 Computing BIONJ tree...
-0.016 seconds
-Log-likelihood of BIONJ tree: -7306.553
+0.035 seconds
+Log-likelihood of BIONJ tree: -7095.818
 --------------------------------------------------------------------
 |             INITIALIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Generating 98 parsimony trees... 1.213 second
-Computing log-likelihood of 98 initial trees ... 1.814 seconds
-Current best score: -7266.772
+Generating 98 parsimony trees... 1.424 second
+Computing log-likelihood of 98 initial trees ... 2.914 seconds
+Current best score: -7040.244
 
 Do NNI search on 20 best initial trees
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 1: -7246.272
+BETTER TREE FOUND at iteration 1: -7007.286
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 2: -7233.085
+BETTER TREE FOUND at iteration 3: -6999.558
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 8: -7229.110
-Iteration 10 / LogL: -7235.818 / Time: 0h:0m:10s
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 16: -7221.841
-Iteration 20 / LogL: -7253.266 / Time: 0h:0m:15s
+BETTER TREE FOUND at iteration 7: -6996.604
+Iteration 10 / LogL: -7017.893 / Time: 0h:0m:17s
+Iteration 20 / LogL: -7023.625 / Time: 0h:0m:27s
 Finish initializing candidate tree set (20)
-Current best tree score: -7221.841 / CPU time: 12.350
+Current best tree score: -6996.604 / CPU time: 26.988
 Number of iterations: 20
 --------------------------------------------------------------------
 |               OPTIMIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 24: -7221.273
+BETTER TREE FOUND at iteration 21: -6996.143
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 27: -7220.005
-Iteration 30 / LogL: -7223.737 / Time: 0h:0m:20s (0h:1m:8s left)
+BETTER TREE FOUND at iteration 22: -6994.452
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 31: -7212.427
+BETTER TREE FOUND at iteration 26: -6989.576
+Iteration 30 / LogL: -7004.861 / Time: 0h:0m:38s (0h:2m:6s left)
+Iteration 40 / LogL: -6995.788 / Time: 0h:0m:47s (0h:1m:45s left)
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 35: -7212.148
+BETTER TREE FOUND at iteration 41: -6989.421
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 36: -7210.559
+BETTER TREE FOUND at iteration 44: -6986.236
+Iteration 50 / LogL: -6995.801 / Time: 0h:0m:56s (0h:1m:48s left)
+Log-likelihood cutoff on original alignment: -7053.195
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 39: -7208.477
-Iteration 40 / LogL: -7210.129 / Time: 0h:0m:24s (0h:1m:3s left)
+BETTER TREE FOUND at iteration 56: -6985.056
+Iteration 60 / LogL: -6992.083 / Time: 0h:1m:5s (0h:1m:46s left)
+Iteration 70 / LogL: -6989.822 / Time: 0h:1m:16s (0h:1m:35s left)
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 41: -7208.158
+BETTER TREE FOUND at iteration 71: -6983.572
+Iteration 80 / LogL: -6985.349 / Time: 0h:1m:27s (0h:1m:40s left)
+Iteration 90 / LogL: -6984.734 / Time: 0h:1m:37s (0h:1m:28s left)
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 49: -7207.419
-Iteration 50 / LogL: -7215.562 / Time: 0h:0m:29s (0h:0m:58s left)
-Log-likelihood cutoff on original alignment: -7270.784
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 57: -7205.741
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 59: -7205.319
-Iteration 60 / LogL: -7211.851 / Time: 0h:0m:33s (0h:0m:56s left)
-Iteration 70 / LogL: -7220.552 / Time: 0h:0m:38s (0h:0m:49s left)
-Iteration 80 / LogL: -7252.210 / Time: 0h:0m:42s (0h:0m:42s left)
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 81: -7202.446
-Estimate model parameters (epsilon = 0.100)
-UPDATE BEST LOG-LIKELIHOOD: -7202.137
-Iteration 90 / LogL: -7208.357 / Time: 0h:0m:47s (0h:0m:48s left)
-Iteration 100 / LogL: -7203.592 / Time: 0h:0m:51s (0h:0m:42s left)
-Log-likelihood cutoff on original alignment: -7270.784
-NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.989
+BETTER TREE FOUND at iteration 93: -6983.250
+Iteration 100 / LogL: -7004.824 / Time: 0h:1m:46s (0h:1m:40s left)
+Log-likelihood cutoff on original alignment: -7047.419
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.988
 NOTE: UFBoot does not converge, continue at least 100 more iterations
-Iteration 110 / LogL: -7207.583 / Time: 0h:0m:56s (0h:0m:46s left)
+Iteration 110 / LogL: -6986.930 / Time: 0h:1m:56s (0h:1m:36s left)
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 118: -7202.001
-Iteration 120 / LogL: -7206.874 / Time: 0h:1m:0s (0h:0m:49s left)
+BETTER TREE FOUND at iteration 116: -6982.579
+Iteration 120 / LogL: -6985.196 / Time: 0h:2m:10s (0h:1m:45s left)
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 128: -7200.961
-Iteration 130 / LogL: -7202.306 / Time: 0h:1m:4s (0h:0m:49s left)
-Iteration 140 / LogL: -7206.518 / Time: 0h:1m:9s (0h:0m:43s left)
-Iteration 150 / LogL: -7205.001 / Time: 0h:1m:14s (0h:0m:38s left)
-Log-likelihood cutoff on original alignment: -7270.784
-Iteration 160 / LogL: -7205.257 / Time: 0h:1m:20s (0h:0m:34s left)
-Iteration 170 / LogL: -7219.313 / Time: 0h:1m:24s (0h:0m:29s left)
-Iteration 180 / LogL: -7203.989 / Time: 0h:1m:28s (0h:0m:23s left)
-Iteration 190 / LogL: -7213.350 / Time: 0h:1m:33s (0h:0m:18s left)
-Iteration 200 / LogL: -7212.505 / Time: 0h:1m:37s (0h:0m:13s left)
-Log-likelihood cutoff on original alignment: -7270.784
-NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.997
-Iteration 210 / LogL: -7204.125 / Time: 0h:1m:42s (0h:0m:43s left)
-Iteration 220 / LogL: -7205.901 / Time: 0h:1m:46s (0h:0m:38s left)
-TREE SEARCH COMPLETED AFTER 229 ITERATIONS / Time: 0h:1m:50s
+BETTER TREE FOUND at iteration 124: -6982.425
+Iteration 130 / LogL: -6993.377 / Time: 0h:2m:21s (0h:1m:42s left)
+Iteration 140 / LogL: -7001.841 / Time: 0h:2m:33s (0h:1m:32s left)
+Iteration 150 / LogL: -6990.492 / Time: 0h:2m:48s (0h:1m:23s left)
+Log-likelihood cutoff on original alignment: -7047.419
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 155: -6982.242
+Iteration 160 / LogL: -6992.020 / Time: 0h:3m:5s (0h:1m:51s left)
+Iteration 170 / LogL: -6989.527 / Time: 0h:3m:18s (0h:1m:39s left)
+BETTER TREE FOUND at iteration 178: -6982.239
+Iteration 180 / LogL: -6982.579 / Time: 0h:3m:35s (0h:1m:58s left)
+Iteration 190 / LogL: -6984.803 / Time: 0h:3m:49s (0h:1m:46s left)
+BETTER TREE FOUND at iteration 191: -6982.238
+UPDATE BEST LOG-LIKELIHOOD: -6982.238
+Iteration 200 / LogL: -6983.975 / Time: 0h:4m:4s (0h:1m:51s left)
+Log-likelihood cutoff on original alignment: -7047.419
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.994
+Iteration 210 / LogL: -6986.173 / Time: 0h:4m:17s (0h:1m:51s left)
+Iteration 220 / LogL: -7000.960 / Time: 0h:4m:32s (0h:1m:39s left)
+BETTER TREE FOUND at iteration 228: -6982.238
+Iteration 230 / LogL: -6987.162 / Time: 0h:4m:45s (0h:2m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -6982.238
+Iteration 240 / LogL: -6982.238 / Time: 0h:4m:56s (0h:1m:49s left)
+Iteration 250 / LogL: -6986.392 / Time: 0h:5m:9s (0h:1m:36s left)
+Log-likelihood cutoff on original alignment: -7047.419
+Iteration 260 / LogL: -6990.734 / Time: 0h:5m:23s (0h:1m:24s left)
+Iteration 270 / LogL: -6983.460 / Time: 0h:5m:37s (0h:1m:12s left)
+Iteration 280 / LogL: -6984.455 / Time: 0h:5m:47s (0h:0m:59s left)
+UPDATE BEST LOG-LIKELIHOOD: -6982.238
+UPDATE BEST LOG-LIKELIHOOD: -6982.237
+Iteration 290 / LogL: -6984.476 / Time: 0h:6m:2s (0h:0m:47s left)
+Iteration 300 / LogL: -6990.833 / Time: 0h:6m:17s (0h:0m:35s left)
+Log-likelihood cutoff on original alignment: -7047.419
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+Iteration 310 / LogL: -6983.256 / Time: 0h:6m:33s (0h:1m:54s left)
+UPDATE BEST LOG-LIKELIHOOD: -6982.237
+Iteration 320 / LogL: -6983.256 / Time: 0h:6m:52s (0h:1m:43s left)
+TREE SEARCH COMPLETED AFTER 329 ITERATIONS / Time: 0h:7m:4s
 
 --------------------------------------------------------------------
 |                    FINALIZING TREE SEARCH                        |
 --------------------------------------------------------------------
 Performs final model parameters optimization
 Estimate model parameters (epsilon = 0.010)
-1. Initial log-likelihood: -7200.961
-Optimal log-likelihood: -7200.961
-Proportion of invariable sites: 0.103
-Gamma shape alpha: 0.962
-Parameters optimization took 1 rounds (0.050 sec)
-BEST SCORE FOUND : -7200.961
+1. Initial log-likelihood: -6982.237
+Optimal log-likelihood: -6982.237
+Gamma shape alpha: 0.661
+Parameters optimization took 1 rounds (0.099 sec)
+BEST SCORE FOUND : -6982.237
 Creating bootstrap support values...
 Split supports printed to NEXUS file tree_ML.splits.nex
-Total tree length: 15.871
+Total tree length: 17.617
 
-Total number of iterations: 229
-CPU time used for tree search: 419.766 sec (0h:6m:59s)
-Wall-clock time used for tree search: 107.125 sec (0h:1m:47s)
-Total CPU time used: 431.391 sec (0h:7m:11s)
-Total wall-clock time used: 110.742 sec (0h:1m:50s)
+Total number of iterations: 329
+CPU time used for tree search: 1671.913 sec (0h:27m:51s)
+Wall-clock time used for tree search: 423.835 sec (0h:7m:3s)
+Total CPU time used: 1676.285 sec (0h:27m:56s)
+Total wall-clock time used: 426.509 sec (0h:7m:6s)
 
 Computing bootstrap consensus tree...
 Reading input file tree_ML.splits.nex...
-101 taxa and 1083 splits.
+97 taxa and 969 splits.
 Consensus tree written to tree_ML.contree
 Reading input trees file tree_ML.contree
-Log-likelihood of consensus tree: -7205.784
+Log-likelihood of consensus tree: -6985.267
 
 Analysis results written to: 
   IQ-TREE report:                tree_ML.iqtree
@@ -371,4 +387,4 @@ Ultrafast bootstrap approximation results written to:
   Consensus tree:                tree_ML.contree
   Screen log file:               tree_ML.log
 
-Date and Time: Fri Nov 27 16:00:57 2026
+Date and Time: Fri Nov 27 22:37:59 2026

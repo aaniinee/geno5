@@ -20,17 +20,17 @@ MIN_LENGTH, MAX_LENGTH = 135, 150
 SEED = 1
 
 # file names
-FASTA_FILE = "_hemoglobin_alpha_101.fasta"
-CSV_FILE = "_hemoglobin_alpha_101.csv"
-REJECTED_FILE = "_rejected.tsv"
-REVIEW_FILE = "_review.tsv"
+FASTA_FILE = "hemoglobin_alpha_101.fasta"
+CSV_FILE = "hemoglobin_alpha_101.csv"
+REJECTED_FILE = "rejected.tsv"
+REVIEW_FILE = "review.tsv"
 
 BASE = '"hemoglobin subunit alpha"[Protein Name] AND Vertebrata[Organism]'
 QUERIES = [BASE + " AND refseq[filter]", BASE]
 
 
 # regex
-TITLE_OK = re.compile(r"hemoglobin subunit alpha(-1)?")
+TITLE_OK = re.compile(r"hemoglobin.*subunit.*alpha", re.IGNORECASE)
 AMINO = set("ACDEFGHIKLMNPQRSTVWY")
 
 GENE_ALPHA1_OK = re.compile(r"^(hba1?|hba-a1?|hba-t1|hbaa1|hba1a|hba1b)$", re.IGNORECASE)
@@ -80,7 +80,6 @@ def gene_is_alpha1(gene):
     return True, f"unknown gene symbol '{g}'"
 
 
-# first filter
 def check_sequence(seq):
     if not set(seq) <= AMINO:
         return False, "non-standard symbols"

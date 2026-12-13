@@ -1,117 +1,91 @@
-import csv
+import csv, os
 from Bio import Phylo
 
-# --- Pliki wejściowe ---
-TREES = {
-    "ML": "tree_ML.treefile",
-    "NJ": "tree_NJ.nwk",
-    "MP": "tree_MP.nwk",
-}
+TREES = {"ML": "tree_ML.treefile", "NJ": "tree_NJ.nwk", "MP": "tree_MP.nwk"}
 CSV_FILE = "hemoglobin_alpha_101.csv"
 REPORT = "taxonomy_comparison_all.txt"
 
-# --- Wczytaj taksonomię z CSV ---
-taxonomy = {}
-with open(CSV_FILE, encoding="utf-8") as f:
+# --- Wczytaj CSV: mapowanie accession -> (species, family, order) ---
+acc2tax = {}     # accession -> {species, family, order}
+with open(CSV_FILE, encoding="utf-8-sig") as f:
     for row in csv.DictReader(f):
-        species = row["Species"].replace(" ", "_")
-        taxonomy[species] = {
-            "family": row["Family"],
-            "order": row["Order"],
+        acc = row.get("Accession", "").strip()
+        sp  = row.get("Species", "").strip()
+        if not acc or not sp:
+            continue
+        acc2tax[acc] = {
+            "species": sp.replace(" ", "_"),
+            "family":  row.get("Family", "NA").strip(),
+            "order":   row.get("Order",  "NA").strip(),
         }
+print(f"CSV: {len(acc2tax)} accessionów")
 
-# --- Funkcja: czy dany zbiór gatunków tworzy jeden klaster? ---
 def is_monophyletic(tree, species_set):
     for clade in tree.get_nonterminals():
         leaves = {t.name for t in clade.get_terminals()}
-        if leaves & species_set:
-            if leaves == species_set:
-                return True
+        if leaves & species_set and leaves == species_set:
+            return True
     return False
 
-# --- Funkcja: analiza jednego drzewa ---
-def analyze_tree(tree_file):
-    tree = Phylo.read(tree_file, "newick")
+def analyze_tree(path):
+    tree = Phylo.read(path, "newick")
+    # Przemianuj liście: accession -> species
+    renamed = 0
+    for t in tree.get_terminals():
+        key = t.name.strip()
+        if key in acc2tax:
+            t.name = acc2tax[key]["species"]
+            renamed += 1
+    print(f"  {path}: {renamed} / 101 liści zmapowanych")
+    if renamed == 0:
+        return {}, {}
+
     leaves_in_tree = {t.name for t in tree.get_terminals()}
 
     by_family, by_order = {}, {}
-    for sp, tax in taxonomy.items():
+    for acc, tax in acc2tax.items():
+        sp = tax["species"]
         if sp not in leaves_in_tree:
             continue
         by_family.setdefault(tax["family"], set()).add(sp)
         by_order.setdefault(tax["order"], set()).add(sp)
 
-    fam_result = {}
-    for fam, members in by_family.items():
-        if len(members) < 2:
-            continue
-        fam_result[fam] = (len(members), is_monophyletic(tree, members))
-
-    order_result = {}
-    for order, members in by_order.items():
-        if len(members) < 2:
-            continue
-        order_result[order] = (len(members), is_monophyletic(tree, members))
-
+    fam_result = {f: (len(m), is_monophyletic(tree, m)) for f, m in by_family.items() if len(m) >= 2}
+    order_result = {o: (len(m), is_monophyletic(tree, m)) for o, m in by_order.items() if len(m) >= 2}
     return fam_result, order_result
 
-# --- Analiza wszystkich drzew ---
+# --- Analiza ---
 results = {}
 for method, path in TREES.items():
-    print(f"Analizuję drzewo {method} ({path})...")
+    if not os.path.exists(path):
+        print(f"⚠️  {method}: brak {path}")
+        continue
+    print(f"Analizuję {method}...")
     results[method] = analyze_tree(path)
+
+if not results:
+    raise SystemExit("❌ brak drzew do analizy")
 
 # --- Raport ---
 with open(REPORT, "w", encoding="utf-8") as f:
-    f.write("PORÓWNANIE DRZEW ML / NJ / MP Z TAKSONOMIĄ NCBI\n")
-    f.write("=" * 70 + "\n\n")
+    f.write("PORÓWNANIE DRZEW ML / NJ / MP Z TAKSONOMIĄ NCBI\n" + "=" * 70 + "\n\n")
+    for key, label in [("family", "RODZINY"), ("order", "RZĘDY")]:
+        f.write(f"\n{label}\n" + "-" * 70 + "\n")
+        f.write(f"{'Nazwa':25s} {'N':>3s}  {'ML':^4s} {'NJ':^4s} {'MP':^4s}  Zgodność\n")
+        all_names = sorted(set().union(*[set(r[0 if key=="family" else 1].keys()) for r in results.values()]))
+        for name in all_names:
+            cells, statuses, n = [], [], 0
+            for method in ["ML", "NJ", "MP"]:
+                d = results.get(method, ({},{}))[0 if key=="family" else 1]
+                if name in d:
+                    n, mono = d[name]
+                    cells.append("✅" if mono else "❌")
+                    statuses.append(mono)
+                else:
+                    cells.append("—")
+            if all(statuses): s = "wszystkie zgodne"
+            elif not any(statuses): s = "wszystkie niezgodne"
+            else: s = "rozbieżne między metodami"
+            f.write(f"{name:25s} {n:>3d}  {cells[0]:^4s} {cells[1]:^4s} {cells[2]:^4s}  {s}\n")
 
-    # --- RODZINY ---
-    f.write("RODZINY (family)\n")
-    f.write("-" * 70 + "\n")
-    f.write(f"{'Rodzina':20s} {'N':>3s}  {'ML':^10s} {'NJ':^10s} {'MP':^10s}  Zgodność\n")
-    all_fams = sorted(set().union(*[r[0].keys() for r in results.values()]))
-    for fam in all_fams:
-        cells = []
-        statuses = []
-        for method in ["ML", "NJ", "MP"]:
-            if fam in results[method][0]:
-                n, mono = results[method][0][fam]
-                cells.append("✅" if mono else "❌")
-                statuses.append(mono)
-            else:
-                cells.append("—")
-        n = results["ML"][0].get(fam, results["NJ"][0].get(fam, (0,)))[0]
-        if all(statuses):
-            agree = "wszystkie zgodne"
-        elif not any(statuses):
-            agree = "wszystkie niezgodne"
-        else:
-            agree = "rozbieżne między metodami"
-        f.write(f"{fam:20s} {n:>3d}  {cells[0]:^10s} {cells[1]:^10s} {cells[2]:^10s}  {agree}\n")
-
-    # --- RZĘDY ---
-    f.write("\n\nRZĘDY (order)\n")
-    f.write("-" * 70 + "\n")
-    f.write(f"{'Rząd':20s} {'N':>3s}  {'ML':^10s} {'NJ':^10s} {'MP':^10s}  Zgodność\n")
-    all_orders = sorted(set().union(*[r[1].keys() for r in results.values()]))
-    for order in all_orders:
-        cells = []
-        statuses = []
-        for method in ["ML", "NJ", "MP"]:
-            if order in results[method][1]:
-                n, mono = results[method][1][order]
-                cells.append("✅" if mono else "❌")
-                statuses.append(mono)
-            else:
-                cells.append("—")
-        n = results["ML"][1].get(order, results["NJ"][1].get(order, (0,)))[0]
-        if all(statuses):
-            agree = "wszystkie zgodne"
-        elif not any(statuses):
-            agree = "wszystkie niezgodne"
-        else:
-            agree = "rozbieżne między metodami"
-        f.write(f"{order:20s} {n:>3d}  {cells[0]:^10s} {cells[1]:^10s} {cells[2]:^10s}  {agree}\n")
-
-print(f"\n✅ Raport zapisany: {REPORT}")
+print(f"\n✅ Raport: {REPORT}")
